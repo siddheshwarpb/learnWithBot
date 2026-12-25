@@ -1,0 +1,3391 @@
+[
+  {
+    "id": "variables_001",
+    "topic": "Variables",
+    "level": "beginner",
+    "python_version": "3.11+",
+    "question": "What is a variable in Python and how do I create one?",
+    "variations": [
+      "how to declare a variable in python",
+      "create variable python",
+      "how does variable assignment work",
+      "store a value in a name"
+    ],
+    "answer": "A variable is a name that refers to a value stored in memory. In Python you create one by assigning a value with `=` without declaring its type first.",
+    "code": "name = 'Ada'\nage = 25\nprint(name, age)",
+    "raises_error": false,
+    "related": [
+      "datatypes_001",
+      "variables_002",
+      "variables_004"
+    ],
+    "source_url": "https://docs.python.org/3/tutorial/introduction.html#using-python-as-a-calculator"
+  },
+  {
+    "id": "variables_002",
+    "topic": "Variables",
+    "level": "beginner",
+    "python_version": "3.11+",
+    "question": "How do I assign multiple variables on one line in Python?",
+    "variations": [
+      "multiple assignment in python",
+      "assign same value to multiple variables",
+      "unpack values into variables",
+      "a, b = 1, 2 python"
+    ],
+    "answer": "Python lets you assign multiple values to multiple variables in one line separated by commas, or assign the same value to several names with chained `=`.",
+    "code": "x, y, z = 10, 20, 30\na = b = 0\nprint(x, y, z, a, b)",
+    "raises_error": false,
+    "related": [
+      "variables_001",
+      "variables_003",
+      "tuples_003"
+    ],
+    "source_url": "https://docs.python.org/3/tutorial/datastructures.html#tuples-and-sequences"
+  },
+  {
+    "id": "variables_003",
+    "topic": "Variables",
+    "level": "beginner",
+    "python_version": "3.11+",
+    "question": "How do I swap two variables in Python?",
+    "variations": [
+      "swap values of a and b without temp variable",
+      "exchange two variables python",
+      "a, b = b, a explained",
+      "switch variable values python"
+    ],
+    "answer": "You can swap two variables in a single statement using tuple unpacking: `a, b = b, a`. Python evaluates the right side first before assigning.",
+    "code": "a, b = 'first', 'second'\na, b = b, a\nprint(a, b)",
+    "raises_error": false,
+    "related": [
+      "variables_002",
+      "tuples_003"
+    ],
+    "source_url": "https://docs.python.org/3/reference/expressions.html#evaluation-order"
+  },
+  {
+    "id": "variables_004",
+    "topic": "Variables",
+    "level": "beginner",
+    "python_version": "3.11+",
+    "question": "What are the variable naming rules and conventions in Python?",
+    "variations": [
+      "valid variable names python",
+      "snake_case naming convention pep 8",
+      "can variable start with number",
+      "python identifier rules"
+    ],
+    "answer": "Variable names must start with a letter or underscore `_` followed by letters, digits, or underscores, and cannot be Python keywords. By PEP 8 convention, variables use `snake_case`.",
+    "code": "user_score = 95\n_internal_flag = True\nprint(user_score, _internal_flag)",
+    "raises_error": false,
+    "related": [
+      "variables_001",
+      "variables_005"
+    ],
+    "source_url": "https://docs.python.org/3/reference/lexical_analysis.html#identifiers"
+  },
+  {
+    "id": "variables_005",
+    "topic": "Variables",
+    "level": "beginner",
+    "python_version": "3.11+",
+    "question": "How do constants and the del keyword work in Python?",
+    "variations": [
+      "define constant in python",
+      "uppercase variable convention python",
+      "delete a variable with del",
+      "remove variable name from scope"
+    ],
+    "answer": "Python does not enforce true constants, so developers write constant names in `UPPER_SNAKE_CASE` as a signal not to reassign them. The `del` keyword removes a variable binding from the current scope.",
+    "code": "MAX_RETRIES = 3\ntemp = 42\ndel temp\nprint(MAX_RETRIES)",
+    "raises_error": false,
+    "related": [
+      "variables_001",
+      "variables_004"
+    ],
+    "source_url": "https://docs.python.org/3/reference/simple_stmts.html#the-del-statement"
+  },
+  {
+    "id": "datatypes_001",
+    "topic": "Data Types",
+    "level": "beginner",
+    "python_version": "3.11+",
+    "question": "What are the basic built-in data types in Python?",
+    "variations": [
+      "python primitive data types",
+      "int float str bool in python",
+      "how to check data type of a variable",
+      "common types in python"
+    ],
+    "answer": "Python's core single-value data types are `int` (whole numbers), `float` (decimal numbers), `str` (text), and `bool` (`True` or `False`). Use `type()` to inspect a value's type.",
+    "code": "count = 10\nprice = 4.5\nlabel = 'book'\nis_ready = True\nprint(type(count), type(price), type(label), type(is_ready))",
+    "raises_error": false,
+    "related": [
+      "variables_001",
+      "datatypes_002",
+      "datatypes_005"
+    ],
+    "source_url": "https://docs.python.org/3/library/stdtypes.html"
+  },
+  {
+    "id": "datatypes_002",
+    "topic": "Data Types",
+    "level": "beginner",
+    "python_version": "3.11+",
+    "question": "How do I convert between data types (type casting) in Python?",
+    "variations": [
+      "convert string to int in python",
+      "cast int to str or float",
+      "type conversion int float str",
+      "change variable type python"
+    ],
+    "answer": "Use built-in constructor functions like `int()`, `float()`, `str()`, and `bool()` to convert values from one type to another when the value is compatible.",
+    "code": "num_text = '42'\nnum = int(num_text)\npi_str = str(3.14)\nprint(num + 8, pi_str)",
+    "raises_error": false,
+    "related": [
+      "datatypes_001",
+      "io_002",
+      "errors_004"
+    ],
+    "source_url": "https://docs.python.org/3/library/functions.html#int"
+  },
+  {
+    "id": "datatypes_003",
+    "topic": "Data Types",
+    "level": "beginner",
+    "python_version": "3.11+",
+    "question": "What is None in Python and how should I check for it?",
+    "variations": [
+      "what does None mean in python",
+      "is None vs == None",
+      "null value equivalent in python",
+      "check if variable is None"
+    ],
+    "answer": "`None` is Python's sole value representing the absence of a value (similar to null in other languages). Always check for it using `is None` or `is not None` rather than `==`.",
+    "code": "result = None\nif result is None:\n    print('No result yet')",
+    "raises_error": false,
+    "related": [
+      "operators_005",
+      "functions_001"
+    ],
+    "source_url": "https://docs.python.org/3/library/constants.html#None"
+  },
+  {
+    "id": "datatypes_004",
+    "topic": "Data Types",
+    "level": "beginner",
+    "python_version": "3.11+",
+    "question": "What are truthy and falsy values in Python?",
+    "variations": [
+      "truthiness in python",
+      "which values evaluate to False",
+      "bool of empty list or empty string",
+      "if list check empty python"
+    ],
+    "answer": "In boolean contexts like `if`, values such as `0`, `0.0`, `''`, `[]`, `{}`, `set()`, `()`, and `None` are falsy (evaluate to `False`). Almost all non-empty or non-zero values are truthy.",
+    "code": "items = []\nif not items:\n    print('Empty list is falsy')\nprint(bool('hello'), bool(0))",
+    "raises_error": false,
+    "related": [
+      "datatypes_001",
+      "control_001"
+    ],
+    "source_url": "https://docs.python.org/3/library/stdtypes.html#truth-value-testing"
+  },
+  {
+    "id": "datatypes_005",
+    "topic": "Data Types",
+    "level": "intermediate",
+    "python_version": "3.11+",
+    "question": "What is the difference between type() and isinstance()?",
+    "variations": [
+      "type vs isinstance python",
+      "best way to check object type",
+      "isinstance with inheritance",
+      "check if variable is int or float"
+    ],
+    "answer": "`type(x)` returns the exact class of `x`, whereas `isinstance(x, cls)` also returns `True` for subclasses (and accepts a tuple of types). Prefer `isinstance()` for type checks.",
+    "code": "value = True\nprint(isinstance(value, bool), isinstance(value, int))\nprint(type(value) is int)",
+    "raises_error": false,
+    "related": [
+      "datatypes_001",
+      "oop_014"
+    ],
+    "source_url": "https://docs.python.org/3/library/functions.html#isinstance"
+  },
+  {
+    "id": "operators_001",
+    "topic": "Operators",
+    "level": "beginner",
+    "python_version": "3.11+",
+    "question": "What arithmetic operators does Python support?",
+    "variations": [
+      "math operators in python",
+      "modulo percent and exponent double star",
+      "how to do power or remainder in python",
+      "basic arithmetic python"
+    ],
+    "answer": "Python supports `+`, `-`, `*`, `/` (float division), `//` (floor division), `%` (remainder/modulo), and `**` (exponentiation).",
+    "code": "print(7 + 3, 7 - 3, 7 * 3)\nprint(7 / 2, 7 // 2, 7 % 2, 2 ** 3)",
+    "raises_error": false,
+    "related": [
+      "operators_002",
+      "operators_007"
+    ],
+    "source_url": "https://docs.python.org/3/reference/expressions.html#binary-arithmetic-operations"
+  },
+  {
+    "id": "operators_002",
+    "topic": "Operators",
+    "level": "beginner",
+    "python_version": "3.11+",
+    "question": "What is the difference between / and // division in Python?",
+    "variations": [
+      "single slash vs double slash python",
+      "floor division vs true division",
+      "integer division in python 3",
+      "why does 4 / 2 return 2.0"
+    ],
+    "answer": "`/` performs true division and always returns a `float` (e.g. `4 / 2 == 2.0`). `//` performs floor division, rounding the result down toward negative infinity.",
+    "code": "print(5 / 2, 5 // 2)\nprint(-5 // 2)  # floors toward -infinity",
+    "raises_error": false,
+    "related": [
+      "operators_001",
+      "datatypes_001"
+    ],
+    "source_url": "https://docs.python.org/3/reference/expressions.html#binary-arithmetic-operations"
+  },
+  {
+    "id": "operators_003",
+    "topic": "Operators",
+    "level": "beginner",
+    "python_version": "3.11+",
+    "question": "What are Python's comparison operators?",
+    "variations": [
+      "compare two values in python",
+      "not equal != and greater than >=",
+      "equality and inequality operators",
+      "comparison operators python"
+    ],
+    "answer": "Python provides `==` (equal), `!=` (not equal), `<`, `<=`, `>`, and `>=`. Every comparison evaluates to a `bool` (`True` or `False`).",
+    "code": "a, b = 10, 20\nprint(a == b, a != b, a < b, b >= 20)",
+    "raises_error": false,
+    "related": [
+      "operators_005",
+      "control_004"
+    ],
+    "source_url": "https://docs.python.org/3/reference/expressions.html#comparisons"
+  },
+  {
+    "id": "operators_004",
+    "topic": "Operators",
+    "level": "beginner",
+    "python_version": "3.11+",
+    "question": "How do and, or, and not work in Python?",
+    "variations": [
+      "logical operators python",
+      "boolean and or not",
+      "short circuit evaluation in python",
+      "combine multiple conditions python"
+    ],
+    "answer": "`and` returns `True` if both sides are truthy, `or` returns `True` if either side is truthy, and `not` flips truthiness. Both `and` and `or` short-circuit (stop evaluating as soon as the outcome is known).",
+    "code": "age = 20\nhas_id = True\nprint(age >= 18 and has_id)\nprint(not False or False)",
+    "raises_error": false,
+    "related": [
+      "control_001",
+      "datatypes_004"
+    ],
+    "source_url": "https://docs.python.org/3/reference/expressions.html#boolean-operations"
+  },
+  {
+    "id": "operators_005",
+    "topic": "Operators",
+    "level": "intermediate",
+    "python_version": "3.11+",
+    "question": "What is the difference between is and == in Python?",
+    "variations": [
+      "is vs == python",
+      "identity vs equality comparison",
+      "when to use is instead of ==",
+      "why does is fail on two equal lists"
+    ],
+    "answer": "`==` checks whether two objects have the same value, while `is` checks whether two names point to the exact same object in memory. Use `==` for values and `is` only for singletons like `None`.",
+    "code": "a = [1, 2]\nb = [1, 2]\nc = a\nprint(a == b, a is b, a is c)",
+    "raises_error": false,
+    "related": [
+      "datatypes_003",
+      "operators_003"
+    ],
+    "source_url": "https://docs.python.org/3/reference/expressions.html#is-not"
+  },
+  {
+    "id": "operators_006",
+    "topic": "Operators",
+    "level": "beginner",
+    "python_version": "3.11+",
+    "question": "How do the in and not in membership operators work?",
+    "variations": [
+      "check if item is in list or string",
+      "not in operator python",
+      "membership test python",
+      "check if key exists in dict with in"
+    ],
+    "answer": "`in` and `not in` test whether a value exists inside a collection (such as a list, tuple, set, string, or dictionary's keys) and return `True` or `False`.",
+    "code": "colors = ['red', 'blue']\nprint('red' in colors, 'green' not in colors)\nprint('py' in 'python')",
+    "raises_error": false,
+    "related": [
+      "lists_009",
+      "sets_001"
+    ],
+    "source_url": "https://docs.python.org/3/reference/expressions.html#membership-test-operations"
+  },
+  {
+    "id": "operators_007",
+    "topic": "Operators",
+    "level": "beginner",
+    "python_version": "3.11+",
+    "question": "How do augmented assignment operators like += and -= work?",
+    "variations": [
+      "what does += mean in python",
+      "increment a variable in python",
+      "compound assignment operators",
+      "why does python not have ++"
+    ],
+    "answer": "Operators like `+=`, `-=`, `*=`, and `/=` update a variable in place using its current value. Python does not have `++` or `--`; use `x += 1` instead.",
+    "code": "score = 10\nscore += 5\nscore *= 2\nprint(score)",
+    "raises_error": false,
+    "related": [
+      "operators_001",
+      "variables_001"
+    ],
+    "source_url": "https://docs.python.org/3/reference/simple_stmts.html#augmented-assignment-statements"
+  },
+  {
+    "id": "operators_008",
+    "topic": "Operators",
+    "level": "intermediate",
+    "python_version": "3.11+",
+    "question": "What is the walrus operator := in Python?",
+    "variations": [
+      "assignment expression := python",
+      "how to use walrus operator",
+      "assign inside if or while condition",
+      "colon equals := python"
+    ],
+    "answer": "The walrus operator `:=` (assignment expression) assigns a value to a variable and returns that value within a larger expression, such as an `if` check or list comprehension.",
+    "code": "items = [1, 2, 3, 4]\nif (n := len(items)) > 3:\n    print(f'List has {n} items')",
+    "raises_error": false,
+    "related": [
+      "variables_001",
+      "control_001"
+    ],
+    "source_url": "https://docs.python.org/3/whatsnew/3.8.html#assignment-expressions"
+  },
+  {
+    "id": "io_001",
+    "topic": "Input and Output",
+    "level": "beginner",
+    "python_version": "3.11+",
+    "question": "How does print() work with sep and end parameters?",
+    "variations": [
+      "print without newline python",
+      "change separator in print",
+      "print sep and end arguments",
+      "how to print on the same line"
+    ],
+    "answer": "`print()` joins its arguments with `sep=' '` and finishes with `end='\\n'` by default. Pass `sep` to change the separator or `end=''` to stay on the same line.",
+    "code": "print('2026', '12', '25', sep='-')\nprint('Loading', end='... ')\nprint('Done')",
+    "raises_error": false,
+    "related": [
+      "strings_001",
+      "io_002"
+    ],
+    "source_url": "https://docs.python.org/3/library/functions.html#print"
+  },
+  {
+    "id": "io_002",
+    "topic": "Input and Output",
+    "level": "beginner",
+    "python_version": "3.11+",
+    "question": "How does input() work in Python and what type does it return?",
+    "variations": [
+      "read user input in python",
+      "convert input() to integer",
+      "why is input always a string",
+      "get number from input python"
+    ],
+    "answer": "`input(prompt)` displays a prompt, waits for the user to press Enter, and always returns a `str`. Wrap it in `int()` or `float()` when you need a number.",
+    "code": "raw_age = '21'  # same string type returned by input('Age: ')\nage = int(raw_age)\nprint(f'Next year: {age + 1}')",
+    "raises_error": false,
+    "related": [
+      "datatypes_002",
+      "io_001"
+    ],
+    "source_url": "https://docs.python.org/3/library/functions.html#input"
+  },
+  {
+    "id": "io_003",
+    "topic": "Basics",
+    "level": "beginner",
+    "python_version": "3.11+",
+    "question": "How do comments and docstrings work in Python?",
+    "variations": [
+      "write single line comment python",
+      "multiline comment or docstring",
+      "what is a docstring in python",
+      "triple quotes documentation string"
+    ],
+    "answer": "Comments start with `#` and are ignored by Python. A docstring is a triple-quoted string (`\"\"\"...\"\"\"`) placed as the first statement of a module, class, or function to document it at runtime via `__doc__`.",
+    "code": "# Single-line comment\ndef square(n):\n    \"\"\"Return n multiplied by itself.\"\"\"\n    return n * n\n\nprint(square.__doc__)",
+    "raises_error": false,
+    "related": [
+      "functions_001",
+      "variables_004"
+    ],
+    "source_url": "https://docs.python.org/3/tutorial/controlflow.html#documentation-strings"
+  },
+  {
+    "id": "io_004",
+    "topic": "Built-in Functions",
+    "level": "beginner",
+    "python_version": "3.11+",
+    "question": "How do len(), sum(), min(), and max() work in Python?",
+    "variations": [
+      "find length of list or string",
+      "sum all numbers in a list",
+      "find smallest and largest item python",
+      "len sum min max built-ins"
+    ],
+    "answer": "`len()` returns the number of items in a container, `sum()` adds numeric items, and `min()` / `max()` return the smallest and largest items.",
+    "code": "nums = [4, 9, 2, 7]\nprint(len(nums), sum(nums), min(nums), max(nums))",
+    "raises_error": false,
+    "related": [
+      "lists_001",
+      "lists_003"
+    ],
+    "source_url": "https://docs.python.org/3/library/functions.html#len"
+  },
+  {
+    "id": "control_001",
+    "topic": "Control Flow",
+    "level": "beginner",
+    "python_version": "3.11+",
+    "question": "How do if, elif, and else statements work in Python?",
+    "variations": [
+      "conditional statements python",
+      "how to write if else in python",
+      "if elif else syntax",
+      "branching logic python"
+    ],
+    "answer": "`if`, `elif`, and `else` run different blocks of code based on boolean conditions. Python checks each condition from top to bottom and executes only the first matching branch.",
+    "code": "score = 82\nif score >= 90:\n    grade = 'A'\nelif score >= 75:\n    grade = 'B'\nelse:\n    grade = 'C'\nprint(grade)",
+    "raises_error": false,
+    "related": [
+      "control_002",
+      "loops_001",
+      "operators_004"
+    ],
+    "source_url": "https://docs.python.org/3/tutorial/controlflow.html#if-statements"
+  },
+  {
+    "id": "control_002",
+    "topic": "Control Flow",
+    "level": "beginner",
+    "python_version": "3.11+",
+    "question": "How do I write a one-line if-else (ternary) expression in Python?",
+    "variations": [
+      "ternary operator in python",
+      "inline if else expression",
+      "conditional expression python",
+      "short if else one liner"
+    ],
+    "answer": "Python's conditional expression has the form `value_if_true if condition else value_if_false`. It evaluates and returns one of the two values cleanly in a single line.",
+    "code": "age = 17\nstatus = 'adult' if age >= 18 else 'minor'\nprint(status)",
+    "raises_error": false,
+    "related": [
+      "control_001",
+      "comprehensions_005"
+    ],
+    "source_url": "https://docs.python.org/3/reference/expressions.html#conditional-expressions"
+  },
+  {
+    "id": "control_003",
+    "topic": "Control Flow",
+    "level": "intermediate",
+    "python_version": "3.11+",
+    "question": "How does match and case (switch statement) work in Python?",
+    "variations": [
+      "switch case in python",
+      "structural pattern matching match case",
+      "python 3.10 match statement",
+      "default case _ in match"
+    ],
+    "answer": "Python 3.10+ supports `match` and `case` for structural pattern matching. It compares a value against patterns (literals, sequences, or types) and uses `case _:` as the wildcard fallback.",
+    "code": "command = 'start'\nmatch command:\n    case 'start':\n        print('Running')\n    case 'stop' | 'quit':\n        print('Stopping')\n    case _:\n        print('Unknown command')",
+    "raises_error": false,
+    "related": [
+      "control_001"
+    ],
+    "source_url": "https://docs.python.org/3/tutorial/controlflow.html#match-statements"
+  },
+  {
+    "id": "control_004",
+    "topic": "Control Flow",
+    "level": "beginner",
+    "python_version": "3.11+",
+    "question": "Can I chain comparison operators like 0 <= x <= 10 in Python?",
+    "variations": [
+      "chained comparisons in python",
+      "check if number is in range 1 to 10",
+      "a < b < c syntax python",
+      "multiple comparisons without and"
+    ],
+    "answer": "Yes! Python allows chaining comparisons naturally: `0 <= x <= 10` means `0 <= x and x <= 10`, except `x` is evaluated only once.",
+    "code": "x = 7\nprint(0 <= x <= 10)\nprint(1 < 5 < 3)",
+    "raises_error": false,
+    "related": [
+      "operators_003",
+      "control_001"
+    ],
+    "source_url": "https://docs.python.org/3/reference/expressions.html#comparisons"
+  },
+  {
+    "id": "loops_001",
+    "topic": "Loops",
+    "level": "beginner",
+    "python_version": "3.11+",
+    "question": "How does a for loop work in Python?",
+    "variations": [
+      "iterate over a list with for",
+      "for loop with range python",
+      "loop through items in python",
+      "for i in range example"
+    ],
+    "answer": "A `for` loop iterates over each item in a sequence or iterable such as a list, string, or `range()`. Python assigns each element to the loop variable one at a time.",
+    "code": "for i in range(1, 4):\n    print(f'Step {i}')",
+    "raises_error": false,
+    "related": [
+      "loops_002",
+      "loops_005",
+      "comprehensions_001"
+    ],
+    "source_url": "https://docs.python.org/3/tutorial/controlflow.html#for-statements"
+  },
+  {
+    "id": "loops_002",
+    "topic": "Loops",
+    "level": "beginner",
+    "python_version": "3.11+",
+    "question": "When and how do I use a while loop in Python?",
+    "variations": [
+      "while loop syntax python",
+      "repeat while condition is true",
+      "difference between for and while",
+      "stop a while loop with break"
+    ],
+    "answer": "A `while` loop repeats a block of code as long as its condition stays `True`. Always update the condition inside the loop (or use `break`) so it does not run forever.",
+    "code": "count = 3\nwhile count > 0:\n    print(count)\n    count -= 1",
+    "raises_error": false,
+    "related": [
+      "loops_001",
+      "loops_003"
+    ],
+    "source_url": "https://docs.python.org/3/reference/compound_stmts.html#while"
+  },
+  {
+    "id": "loops_003",
+    "topic": "Loops",
+    "level": "beginner",
+    "python_version": "3.11+",
+    "question": "What is the difference between break and continue in Python?",
+    "variations": [
+      "break vs continue in loops",
+      "exit a loop early python",
+      "skip current iteration in for loop",
+      "how to stop a loop early"
+    ],
+    "answer": "`break` immediately exits the innermost enclosing loop, while `continue` skips the rest of the current iteration and jumps to the next one.",
+    "code": "for n in range(1, 6):\n    if n == 2:\n        continue\n    if n == 5:\n        break\n    print(n)",
+    "raises_error": false,
+    "related": [
+      "loops_001",
+      "loops_004"
+    ],
+    "source_url": "https://docs.python.org/3/tutorial/controlflow.html#break-and-continue-statements-and-else-clauses-on-loops"
+  },
+  {
+    "id": "loops_004",
+    "topic": "Loops",
+    "level": "intermediate",
+    "python_version": "3.11+",
+    "question": "How does the else clause on a for or while loop work?",
+    "variations": [
+      "for else loop in python",
+      "when does loop else run",
+      "while else statement python",
+      "search with for break else"
+    ],
+    "answer": "A loop's `else` block runs only if the loop finished normally without hitting a `break` statement. It is very handy when searching for an item and handling the not-found case.",
+    "code": "for n in [2, 4, 6]:\n    if n % 2 == 1:\n        print('Found odd')\n        break\nelse:\n    print('All even')",
+    "raises_error": false,
+    "related": [
+      "loops_001",
+      "loops_003"
+    ],
+    "source_url": "https://docs.python.org/3/tutorial/controlflow.html#break-and-continue-statements-and-else-clauses-on-loops"
+  },
+  {
+    "id": "loops_005",
+    "topic": "Loops",
+    "level": "beginner",
+    "python_version": "3.11+",
+    "question": "How do I get both the index and item while looping with enumerate()?",
+    "variations": [
+      "loop with index and value python",
+      "enumerate function example",
+      "start enumerate at 1",
+      "get index inside for loop"
+    ],
+    "answer": "`enumerate(iterable, start=0)` yields `(index, item)` pairs as you iterate, avoiding manual counter variables or `range(len(...))`.",
+    "code": "tasks = ['code', 'test', 'ship']\nfor idx, task in enumerate(tasks, start=1):\n    print(idx, task)",
+    "raises_error": false,
+    "related": [
+      "loops_001",
+      "loops_006"
+    ],
+    "source_url": "https://docs.python.org/3/library/functions.html#enumerate"
+  },
+  {
+    "id": "loops_006",
+    "topic": "Loops",
+    "level": "beginner",
+    "python_version": "3.11+",
+    "question": "How do I loop over two lists at the same time with zip()?",
+    "variations": [
+      "iterate two lists together python",
+      "zip function in python",
+      "combine two lists into pairs",
+      "parallel loop python"
+    ],
+    "answer": "`zip()` pairs up elements from two or more iterables in parallel and stops when the shortest iterable runs out (pass `strict=True` in Python 3.10+ to require equal lengths).",
+    "code": "names = ['Ada', 'Lin']\nscores = [98, 92]\nfor name, score in zip(names, scores):\n    print(name, score)",
+    "raises_error": false,
+    "related": [
+      "loops_005",
+      "dicts_001"
+    ],
+    "source_url": "https://docs.python.org/3/library/functions.html#zip"
+  },
+  {
+    "id": "loops_007",
+    "topic": "Control Flow",
+    "level": "beginner",
+    "python_version": "3.11+",
+    "question": "What does the pass statement do in Python?",
+    "variations": [
+      "why use pass in python",
+      "empty function or class placeholder",
+      "no-op statement python",
+      "difference between pass and continue"
+    ],
+    "answer": "`pass` is a null statement that does nothing. You use it as a syntactic placeholder where Python requires a body (such as an empty function, class, or `if` branch) that you plan to fill in later.",
+    "code": "def todo_feature():\n    pass\n\ntodo_feature()\nprint('Valid syntax')",
+    "raises_error": false,
+    "related": [
+      "loops_003",
+      "functions_001"
+    ],
+    "source_url": "https://docs.python.org/3/tutorial/controlflow.html#pass-statements"
+  },
+  {
+    "id": "loops_008",
+    "topic": "Loops",
+    "level": "beginner",
+    "python_version": "3.11+",
+    "question": "How do nested loops work in Python?",
+    "variations": [
+      "for loop inside a for loop",
+      "iterate 2d matrix python",
+      "nested loop example",
+      "loop over rows and columns"
+    ],
+    "answer": "A nested loop places one loop inside another. For each iteration of the outer loop, the inner loop runs completely from start to finish.",
+    "code": "grid = [[1, 2], [3, 4]]\nfor row in grid:\n    for cell in row:\n        print(cell, end=' ')",
+    "raises_error": false,
+    "related": [
+      "loops_001",
+      "lists_007"
+    ],
+    "source_url": "https://docs.python.org/3/tutorial/controlflow.html#for-statements"
+  },
+  {
+    "id": "loops_009",
+    "topic": "Built-in Functions",
+    "level": "beginner",
+    "python_version": "3.11+",
+    "question": "How do any() and all() work in Python?",
+    "variations": [
+      "check if all items satisfy condition",
+      "check if at least one item is true",
+      "any and all built in functions",
+      "all elements true python"
+    ],
+    "answer": "`all(iterable)` returns `True` if every item is truthy (or the iterable is empty). `any(iterable)` returns `True` if at least one item is truthy, short-circuiting early.",
+    "code": "nums = [2, 4, 6]\nprint(all(n % 2 == 0 for n in nums))\nprint(any(n > 5 for n in nums))",
+    "raises_error": false,
+    "related": [
+      "datatypes_004",
+      "generators_002"
+    ],
+    "source_url": "https://docs.python.org/3/library/functions.html#all"
+  },
+  {
+    "id": "loops_010",
+    "topic": "Loops",
+    "level": "beginner",
+    "python_version": "3.11+",
+    "question": "How does range() work with start, stop, and step?",
+    "variations": [
+      "range function arguments python",
+      "count backwards with range",
+      "range step parameter",
+      "generate sequence of numbers"
+    ],
+    "answer": "`range(start, stop, step)` generates integers lazily starting at `start` (default 0), stopping before `stop`, and incrementing by `step` (which can be negative to count down).",
+    "code": "print(list(range(0, 10, 2)))\nprint(list(range(5, 0, -1)))",
+    "raises_error": false,
+    "related": [
+      "loops_001",
+      "lists_010"
+    ],
+    "source_url": "https://docs.python.org/3/library/stdtypes.html#range"
+  },
+  {
+    "id": "strings_001",
+    "topic": "Strings",
+    "level": "beginner",
+    "python_version": "3.11+",
+    "question": "What is a string in Python and how do you format strings with f-strings?",
+    "variations": [
+      "how do strings work in python",
+      "f-string formatting example",
+      "create text variable python",
+      "embed variable inside string"
+    ],
+    "answer": "A string (`str`) is an immutable sequence of characters enclosed in single or double quotes. f-strings (`f\"...\"`) evaluate expressions inside `{}` directly inside the string.",
+    "code": "language = 'Python'\nversion = 3.12\nmessage = f'{language} {version} is clear'\nprint(message)",
+    "raises_error": false,
+    "related": [
+      "strings_002",
+      "strings_009",
+      "strings_006"
+    ],
+    "source_url": "https://docs.python.org/3/tutorial/introduction.html#text"
+  },
+  {
+    "id": "strings_002",
+    "topic": "Strings",
+    "level": "beginner",
+    "python_version": "3.11+",
+    "question": "How do string indexing and slicing work in Python?",
+    "variations": [
+      "get substring in python",
+      "reverse a string with slicing",
+      "negative index on string",
+      "slice characters of string"
+    ],
+    "answer": "Like lists, strings support zero-based indexing (`s[0]`), negative indexing (`s[-1]` for the last character), and slicing (`s[start:stop:step]`). `s[::-1]` reverses a string.",
+    "code": "word = 'Python'\nprint(word[0], word[-1], word[1:4], word[::-1])",
+    "raises_error": false,
+    "related": [
+      "strings_001",
+      "lists_002"
+    ],
+    "source_url": "https://docs.python.org/3/tutorial/introduction.html#text"
+  },
+  {
+    "id": "strings_003",
+    "topic": "Strings",
+    "level": "beginner",
+    "python_version": "3.11+",
+    "question": "How do multiline strings and raw strings work in Python?",
+    "variations": [
+      "string across multiple lines",
+      "what is r prefix raw string",
+      "prevent backslash escaping in windows path or regex",
+      "triple quoted string python"
+    ],
+    "answer": "Triple quotes (`'''...'''` or `\"\"\"...\"\"\"`) preserve line breaks across multiple lines. Prefixing a string with `r` creates a raw string where backslashes are treated literally—useful for regexes and Windows paths.",
+    "code": "poem = '''Line one\nLine two'''\npath = r'C:\\Users\\pypal\\notes.txt'\nprint(poem)\nprint(path)",
+    "raises_error": false,
+    "related": [
+      "strings_001",
+      "strings_010",
+      "modules_007"
+    ],
+    "source_url": "https://docs.python.org/3/reference/lexical_analysis.html#string-and-bytes-literals"
+  },
+  {
+    "id": "strings_004",
+    "topic": "Strings",
+    "level": "beginner",
+    "python_version": "3.11+",
+    "question": "How do split() and join() work on strings?",
+    "variations": [
+      "split string into list of words",
+      "join list of strings into one string",
+      "split by comma python",
+      "convert list to string python"
+    ],
+    "answer": "`s.split(sep)` breaks a string into a list of substrings (by whitespace if `sep` is omitted). `sep.join(iterable)` combines a sequence of strings with `sep` between each item.",
+    "code": "words = 'learn python clearly'.split()\ncsv_line = ','.join(words)\nprint(words, '->', csv_line)",
+    "raises_error": false,
+    "related": [
+      "strings_013",
+      "lists_001"
+    ],
+    "source_url": "https://docs.python.org/3/library/stdtypes.html#str.split"
+  },
+  {
+    "id": "strings_005",
+    "topic": "Strings",
+    "level": "beginner",
+    "python_version": "3.11+",
+    "question": "How do I remove leading and trailing whitespace with strip()?",
+    "variations": [
+      "trim whitespace from string python",
+      "strip lstrip rstrip difference",
+      "remove newline at end of string",
+      "clean spaces around string"
+    ],
+    "answer": "`s.strip()` removes whitespace (or specified characters) from both ends of a string. `lstrip()` trims only the left side and `rstrip()` trims only the right side.",
+    "code": "raw = '  hello world\\n'\nprint(repr(raw.strip()))\nprint(repr('***hi***'.strip('*')))",
+    "raises_error": false,
+    "related": [
+      "strings_004",
+      "files_002"
+    ],
+    "source_url": "https://docs.python.org/3/library/stdtypes.html#str.strip"
+  },
+  {
+    "id": "strings_006",
+    "topic": "Strings",
+    "level": "beginner",
+    "python_version": "3.11+",
+    "question": "Why are strings immutable and how does replace() work?",
+    "variations": [
+      "can you modify a character in a string",
+      "replace substring in python",
+      "why does string method return a new string",
+      "strings cannot be changed in place",
+      "replace text in a string without changing original"
+    ],
+    "answer": "Strings are immutable, meaning you cannot assign to `s[0]`. Methods like `s.replace(old, new)` return a brand-new string, leaving the original unchanged unless you reassign it.",
+    "code": "text = 'I like Java'\nupdated = text.replace('Java', 'Python')\nprint(text, '|', updated)",
+    "raises_error": false,
+    "related": [
+      "strings_001",
+      "errors_003"
+    ],
+    "source_url": "https://docs.python.org/3/library/stdtypes.html#str.replace"
+  },
+  {
+    "id": "strings_007",
+    "topic": "Strings",
+    "level": "beginner",
+    "python_version": "3.11+",
+    "question": "How do I change string case (lower, upper, title, casefold)?",
+    "variations": [
+      "convert string to lowercase or uppercase",
+      "capitalize words in python",
+      "case insensitive comparison casefold",
+      "lower vs casefold python"
+    ],
+    "answer": "Use `.lower()`, `.upper()`, `.capitalize()`, or `.title()` to transform letter casing. For reliable case-insensitive comparisons across Unicode characters, use `.casefold()`.",
+    "code": "s = 'python study'\nprint(s.upper(), s.title(), 'Straße'.casefold())",
+    "raises_error": false,
+    "related": [
+      "strings_001",
+      "strings_008"
+    ],
+    "source_url": "https://docs.python.org/3/library/stdtypes.html#str.casefold"
+  },
+  {
+    "id": "strings_008",
+    "topic": "Strings",
+    "level": "beginner",
+    "python_version": "3.11+",
+    "question": "How do I search for substrings using in, find(), startswith(), and endswith()?",
+    "variations": [
+      "check if string contains word",
+      "find index of substring python",
+      "difference between find and index on string",
+      "check prefix or suffix of string"
+    ],
+    "answer": "Use `'sub' in s` to check presence, `s.find('sub')` to get the first index (or `-1` if missing—unlike `s.index()`, which raises `ValueError`), and `startswith()` / `endswith()` for prefixes and suffixes.",
+    "code": "filename = 'report_final.pdf'\nprint('final' in filename, filename.find('final'))\nprint(filename.startswith('report'), filename.endswith('.pdf'))",
+    "raises_error": false,
+    "related": [
+      "operators_006",
+      "strings_001"
+    ],
+    "source_url": "https://docs.python.org/3/library/stdtypes.html#str.find"
+  },
+  {
+    "id": "strings_009",
+    "topic": "Strings",
+    "level": "intermediate",
+    "python_version": "3.11+",
+    "question": "How do I format numbers, decimals, and padding in f-strings?",
+    "variations": [
+      "round float to 2 decimal places in f-string",
+      "format number with commas python",
+      "zero pad numbers f-string",
+      "f-string format specifier"
+    ],
+    "answer": "Add a colon `:` inside `{}` followed by a format specifier: `:.2f` for 2 decimal places, `:,` for thousand separators, and `:04d` for zero-padded integers.",
+    "code": "price = 1234.5\nidx = 7\nprint(f'${price:,.2f} | ID: {idx:04d}')",
+    "raises_error": false,
+    "related": [
+      "strings_001",
+      "datatypes_001"
+    ],
+    "source_url": "https://docs.python.org/3/library/string.html#format-specification-mini-language"
+  },
+  {
+    "id": "strings_010",
+    "topic": "Strings",
+    "level": "beginner",
+    "python_version": "3.11+",
+    "question": "What are escape characters like \\n, \\t, and \\\\ in Python strings?",
+    "variations": [
+      "newline and tab in python string",
+      "escape quotes inside string",
+      "backslash escape sequences python",
+      "how to print a literal backslash"
+    ],
+    "answer": "A backslash `\\` starts an escape sequence: `\\n` inserts a newline, `\\t` inserts a tab, `\\'` or `\\\"` includes a quote, and `\\\\` represents a literal backslash.",
+    "code": "print('Col1\\tCol2\\nVal1\\tVal2')\nprint('It\\'s clear!')",
+    "raises_error": false,
+    "related": [
+      "strings_003",
+      "strings_001"
+    ],
+    "source_url": "https://docs.python.org/3/reference/lexical_analysis.html#escape-sequences"
+  },
+  {
+    "id": "strings_011",
+    "topic": "Strings",
+    "level": "beginner",
+    "python_version": "3.11+",
+    "question": "How do I check if a string contains only digits or letters?",
+    "variations": [
+      "isdigit isalpha isalnum python",
+      "check if string is a number",
+      "validate alphabetic string python",
+      "check alphanumeric string"
+    ],
+    "answer": "`s.isdigit()` checks for digits, `s.isalpha()` checks for letters only, and `s.isalnum()` checks for letters or digits (and all return `False` for an empty string).",
+    "code": "print('123'.isdigit(), 'abc'.isalpha(), 'py3'.isalnum(), ''.isdigit())",
+    "raises_error": false,
+    "related": [
+      "datatypes_002",
+      "strings_001"
+    ],
+    "source_url": "https://docs.python.org/3/library/stdtypes.html#str.isdigit"
+  },
+  {
+    "id": "strings_012",
+    "topic": "Strings",
+    "level": "beginner",
+    "python_version": "3.11+",
+    "question": "How do I count occurrences of a character or substring in a string?",
+    "variations": [
+      "count how many times a letter appears",
+      "str.count method python",
+      "frequency of substring in string",
+      "count characters in string"
+    ],
+    "answer": "Use `s.count(sub)` to count non-overlapping occurrences of `sub` inside `s`. You can optionally pass `start` and `end` slice bounds.",
+    "code": "sentence = 'banana bread'\nprint(sentence.count('a'), sentence.count('na'))",
+    "raises_error": false,
+    "related": [
+      "strings_008",
+      "dicts_008"
+    ],
+    "source_url": "https://docs.python.org/3/library/stdtypes.html#str.count"
+  },
+  {
+    "id": "strings_013",
+    "topic": "Strings",
+    "level": "intermediate",
+    "python_version": "3.11+",
+    "question": "Why is join() better than + for building strings in a loop?",
+    "variations": [
+      "concatenate many strings efficiently",
+      "string concatenation performance python",
+      "plus vs join for strings",
+      "combine strings in loop python"
+    ],
+    "answer": "Because strings are immutable, repeated `s += piece` in a loop creates a new string copy each time. Collecting pieces in a list and calling `''.join(pieces)` once is cleaner and faster.",
+    "code": "parts = [str(i) for i in range(5)]\nresult = '-'.join(parts)\nprint(result)",
+    "raises_error": false,
+    "related": [
+      "strings_004",
+      "strings_006"
+    ],
+    "source_url": "https://docs.python.org/3/library/stdtypes.html#str.join"
+  },
+  {
+    "id": "strings_014",
+    "topic": "Strings",
+    "level": "intermediate",
+    "python_version": "3.11+",
+    "question": "How do ord() and chr() convert between characters and Unicode numbers?",
+    "variations": [
+      "ascii or unicode code of character python",
+      "convert integer to character chr",
+      "ord and chr functions",
+      "character code point python"
+    ],
+    "answer": "`ord(ch)` returns the integer Unicode code point of a single character, and `chr(n)` does the reverse, turning an integer code point back into a character.",
+    "code": "code = ord('A')\nprint(code, chr(code + 1))",
+    "raises_error": false,
+    "related": [
+      "strings_001",
+      "datatypes_002"
+    ],
+    "source_url": "https://docs.python.org/3/library/functions.html#ord"
+  },
+  {
+    "id": "lists_001",
+    "topic": "Lists",
+    "level": "beginner",
+    "python_version": "3.11+",
+    "question": "What is a list in Python?",
+    "variations": [
+      "define list",
+      "how do python lists work",
+      "how do i store many items in order",
+      "ordered changeable collection in python"
+    ],
+    "answer": "A list is an ordered, changeable (mutable) collection of items written with square brackets `[]`. You can add items with `.append()`, access items by index, and update them in place.",
+    "code": "fruits = ['apple', 'mango']\nfruits.append('banana')\nprint(fruits[0], fruits)",
+    "raises_error": false,
+    "related": [
+      "lists_002",
+      "lists_003",
+      "tuples_001"
+    ],
+    "source_url": "https://docs.python.org/3/tutorial/datastructures.html#more-on-lists"
+  },
+  {
+    "id": "lists_002",
+    "topic": "Lists",
+    "level": "beginner",
+    "python_version": "3.11+",
+    "question": "How does list slicing work in Python?",
+    "variations": [
+      "slice a list in python",
+      "get sublist using colon syntax",
+      "start stop step slicing python",
+      "how to reverse a list with slicing"
+    ],
+    "answer": "Slicing extracts a portion of a list using `items[start:stop:step]`. The `start` index is included, `stop` is excluded, and negative indices count from the end.",
+    "code": "nums = [10, 20, 30, 40, 50]\nprint(nums[1:4])\nprint(nums[:3])\nprint(nums[::-1])",
+    "raises_error": false,
+    "related": [
+      "lists_001",
+      "strings_002"
+    ],
+    "source_url": "https://docs.python.org/3/tutorial/introduction.html#lists"
+  },
+  {
+    "id": "lists_003",
+    "topic": "Lists",
+    "level": "beginner",
+    "python_version": "3.11+",
+    "question": "How do I sort a list in Python?",
+    "variations": [
+      "difference between sort and sorted for lists",
+      "sort list ascending or descending",
+      "arrange list items in order",
+      "sort a python list"
+    ],
+    "answer": "`list.sort()` sorts a list in place and returns `None`, while `sorted(iterable)` returns a new sorted list without modifying the original. Pass `reverse=True` for descending order.",
+    "code": "scores = [42, 15, 88, 23]\nin_order = sorted(scores)\nscores.sort(reverse=True)\nprint('new:', in_order, 'in-place:', scores)",
+    "raises_error": false,
+    "related": [
+      "lists_001",
+      "dicts_002",
+      "lists_010"
+    ],
+    "source_url": "https://docs.python.org/3/howto/sorting.html"
+  },
+  {
+    "id": "lists_004",
+    "topic": "Lists",
+    "level": "beginner",
+    "python_version": "3.11+",
+    "question": "What is the difference between append(), extend(), and insert() on a list?",
+    "variations": [
+      "append vs extend python list",
+      "add multiple items to a list",
+      "insert item at specific index in list",
+      "how to add elements to list"
+    ],
+    "answer": "`append(x)` adds `x` as a single element at the end, `extend(iterable)` adds every element from another iterable to the end, and `insert(i, x)` places `x` at index `i`.",
+    "code": "nums = [1, 2]\nnums.append([3, 4])\nnums2 = [1, 2]\nnums2.extend([3, 4])\nnums2.insert(1, 99)\nprint(nums)\nprint(nums2)",
+    "raises_error": false,
+    "related": [
+      "lists_001",
+      "lists_005"
+    ],
+    "source_url": "https://docs.python.org/3/tutorial/datastructures.html#more-on-lists"
+  },
+  {
+    "id": "lists_005",
+    "topic": "Lists",
+    "level": "beginner",
+    "python_version": "3.11+",
+    "question": "How do I remove items from a list (remove, pop, del, clear)?",
+    "variations": [
+      "difference between remove and pop in list",
+      "delete item from list by index",
+      "remove element by value python",
+      "empty a list with clear"
+    ],
+    "answer": "`remove(val)` deletes the first matching value, `pop(i)` removes and returns the item at index `i` (default last), `del lst[i]` deletes by index or slice without returning, and `clear()` empties the list.",
+    "code": "items = ['a', 'b', 'c', 'd']\nitems.remove('b')\nlast = items.pop()\ndel items[0]\nprint(last, items)",
+    "raises_error": false,
+    "related": [
+      "lists_001",
+      "errors_002",
+      "errors_014"
+    ],
+    "source_url": "https://docs.python.org/3/tutorial/datastructures.html#the-del-statement"
+  },
+  {
+    "id": "lists_006",
+    "topic": "Lists",
+    "level": "intermediate",
+    "python_version": "3.11+",
+    "question": "How do I copy a list properly (shallow copy vs deep copy)?",
+    "variations": [
+      "copy a list without modifying original",
+      "shallow copy vs deep copy python",
+      "why does b = a change both lists",
+      "copy.deepcopy example"
+    ],
+    "answer": "Assigning `b = a` only creates another reference to the same list. Use `a.copy()` or `list(a)` for a shallow copy, or `copy.deepcopy(a)` when copying nested lists or dicts.",
+    "code": "import copy\na = [[1, 2], [3, 4]]\nshallow = a.copy()\ndeep = copy.deepcopy(a)\nshallow[0][0] = 99\nprint('original:', a, 'deep:', deep)",
+    "raises_error": false,
+    "related": [
+      "lists_007",
+      "operators_005"
+    ],
+    "source_url": "https://docs.python.org/3/library/copy.html"
+  },
+  {
+    "id": "lists_007",
+    "topic": "Lists",
+    "level": "intermediate",
+    "python_version": "3.11+",
+    "question": "How do 2D (nested) lists work and why is [[0]*3]*3 a bug?",
+    "variations": [
+      "create 2d list in python",
+      "nested list multiplication pitfall",
+      "why multiplying nested lists shares rows",
+      "initialize matrix in python"
+    ],
+    "answer": "Multiplying a list of lists like `[[0] * 3] * 3` repeats references to the exact same inner row, so changing one row changes all of them. Build independent rows with a list comprehension instead.",
+    "code": "grid = [[0 for _ in range(3)] for _ in range(2)]\ngrid[0][1] = 5\nprint(grid)",
+    "raises_error": false,
+    "related": [
+      "lists_006",
+      "comprehensions_001",
+      "loops_008"
+    ],
+    "source_url": "https://docs.python.org/3/faq/programming.html#how-do-i-create-a-multidimensional-list"
+  },
+  {
+    "id": "lists_008",
+    "topic": "Lists",
+    "level": "intermediate",
+    "python_version": "3.11+",
+    "question": "How does starred unpacking like first, *rest = items work?",
+    "variations": [
+      "unpack list with star operator",
+      "capture remaining elements in list unpacking",
+      "first *middle last unpacking python",
+      "extended iterable unpacking"
+    ],
+    "answer": "A single `*name` target during unpacking collects zero or more remaining items into a list, making it easy to grab the head, tail, or middle of a sequence.",
+    "code": "first, *middle, last = [10, 20, 30, 40, 50]\nprint(first, middle, last)",
+    "raises_error": false,
+    "related": [
+      "tuples_003",
+      "variables_002"
+    ],
+    "source_url": "https://docs.python.org/3/tutorial/datastructures.html#tuples-and-sequences"
+  },
+  {
+    "id": "lists_009",
+    "topic": "Lists",
+    "level": "beginner",
+    "python_version": "3.11+",
+    "question": "How do I find an item's index or count occurrences in a list?",
+    "variations": [
+      "find position of element in list",
+      "list index and count methods",
+      "check if value exists in list before index",
+      "how many times does item appear in list"
+    ],
+    "answer": "`lst.count(x)` returns how many times `x` appears, and `lst.index(x)` returns the first index of `x` (raising `ValueError` if missing, so check `if x in lst:` first).",
+    "code": "nums = [3, 5, 3, 8]\nprint(nums.count(3))\nif 5 in nums:\n    print('Index of 5:', nums.index(5))",
+    "raises_error": false,
+    "related": [
+      "operators_006",
+      "lists_001"
+    ],
+    "source_url": "https://docs.python.org/3/tutorial/datastructures.html#more-on-lists"
+  },
+  {
+    "id": "lists_010",
+    "topic": "Lists",
+    "level": "beginner",
+    "python_version": "3.11+",
+    "question": "How do I reverse a list in Python?",
+    "variations": [
+      "reverse vs reversed python",
+      "reverse list in place or new copy",
+      "iterate list backwards",
+      "flip order of list items"
+    ],
+    "answer": "`lst.reverse()` reverses the list in place and returns `None`. `reversed(lst)` returns a reverse iterator without changing the original, and `lst[::-1]` creates a reversed copy.",
+    "code": "items = [1, 2, 3]\ncopy_rev = list(reversed(items))\nitems.reverse()\nprint(copy_rev, items)",
+    "raises_error": false,
+    "related": [
+      "lists_002",
+      "lists_003"
+    ],
+    "source_url": "https://docs.python.org/3/library/functions.html#reversed"
+  },
+  {
+    "id": "tuples_001",
+    "topic": "Tuples",
+    "level": "beginner",
+    "python_version": "3.11+",
+    "question": "What is a tuple in Python and how is it different from a list?",
+    "variations": [
+      "define tuple",
+      "list vs tuple python",
+      "immutable sequence in python",
+      "when to use a tuple"
+    ],
+    "answer": "A tuple is an ordered, unchangeable (immutable) collection of items written with parentheses `()`. Because it cannot be modified after creation, it is useful for fixed records like coordinates.",
+    "code": "point = (3, 4)\nx, y = point\nprint(point[0], x, y)",
+    "raises_error": false,
+    "related": [
+      "lists_001",
+      "tuples_002",
+      "tuples_003"
+    ],
+    "source_url": "https://docs.python.org/3/tutorial/datastructures.html#tuples-and-sequences"
+  },
+  {
+    "id": "tuples_002",
+    "topic": "Tuples",
+    "level": "beginner",
+    "python_version": "3.11+",
+    "question": "How do I create a tuple with only one item in Python?",
+    "variations": [
+      "single element tuple trailing comma",
+      "why is (5) an int and not a tuple",
+      "one item tuple syntax python",
+      "singleton tuple python"
+    ],
+    "answer": "A single-element tuple requires a trailing comma, like `(5,)`. Without the comma, `(5)` is just the integer `5` inside grouping parentheses.",
+    "code": "not_a_tuple = (5)\nsingle_tuple = (5,)\nprint(type(not_a_tuple), type(single_tuple))",
+    "raises_error": false,
+    "related": [
+      "tuples_001",
+      "datatypes_001"
+    ],
+    "source_url": "https://docs.python.org/3/tutorial/datastructures.html#tuples-and-sequences"
+  },
+  {
+    "id": "tuples_003",
+    "topic": "Tuples",
+    "level": "beginner",
+    "python_version": "3.11+",
+    "question": "How does tuple packing and unpacking work?",
+    "variations": [
+      "unpack tuple into variables",
+      "tuple packing without parentheses",
+      "ignore values with underscore in unpacking",
+      "destructure tuple python"
+    ],
+    "answer": "Comma-separated values pack automatically into a tuple, and matching variables on the left side unpack them in order. Use `_` by convention for values you want to ignore.",
+    "code": "record = 'Ada', 'Python', 2026\nname, _, year = record\nprint(name, year)",
+    "raises_error": false,
+    "related": [
+      "tuples_001",
+      "variables_002",
+      "lists_008"
+    ],
+    "source_url": "https://docs.python.org/3/tutorial/datastructures.html#tuples-and-sequences"
+  },
+  {
+    "id": "tuples_004",
+    "topic": "Tuples",
+    "level": "intermediate",
+    "python_version": "3.11+",
+    "question": "What is a namedtuple in Python?",
+    "variations": [
+      "collections namedtuple example",
+      "tuple with named fields",
+      "immutable record with attribute access",
+      "when to use namedtuple"
+    ],
+    "answer": "`collections.namedtuple` creates a lightweight tuple subclass whose elements can be accessed by field name (`point.x`) as well as by index (`point[0]`), making code self-documenting.",
+    "code": "from collections import namedtuple\nPoint = namedtuple('Point', ['x', 'y'])\np = Point(3, 4)\nprint(p.x, p.y, p[0])",
+    "raises_error": false,
+    "related": [
+      "tuples_001",
+      "oop_012"
+    ],
+    "source_url": "https://docs.python.org/3/library/collections.html#collections.namedtuple"
+  },
+  {
+    "id": "sets_001",
+    "topic": "Sets",
+    "level": "beginner",
+    "python_version": "3.11+",
+    "question": "What is a set in Python?",
+    "variations": [
+      "define set in python",
+      "remove duplicates with set",
+      "unordered unique items collection",
+      "how do python sets work"
+    ],
+    "answer": "A set is an unordered collection of unique, hashable items written with `{}`. Sets automatically eliminate duplicates and provide very fast `in` membership testing.",
+    "code": "tags = {'python', 'nlp', 'python'}\ntags.add('ml')\nprint(sorted(tags), 'nlp' in tags)",
+    "raises_error": false,
+    "related": [
+      "sets_002",
+      "sets_003",
+      "lists_001"
+    ],
+    "source_url": "https://docs.python.org/3/tutorial/datastructures.html#sets"
+  },
+  {
+    "id": "sets_002",
+    "topic": "Sets",
+    "level": "beginner",
+    "python_version": "3.11+",
+    "question": "How do I create an empty set in Python?",
+    "variations": [
+      "empty set vs empty dict",
+      "why is {} a dictionary not a set",
+      "initialize empty set python",
+      "set() syntax"
+    ],
+    "answer": "Use `set()` to create an empty set. Empty curly braces `{}` always create an empty dictionary (`dict`) in Python.",
+    "code": "empty_set = set()\nempty_dict = {}\nprint(type(empty_set), type(empty_dict))",
+    "raises_error": false,
+    "related": [
+      "sets_001",
+      "dicts_001"
+    ],
+    "source_url": "https://docs.python.org/3/tutorial/datastructures.html#sets"
+  },
+  {
+    "id": "sets_003",
+    "topic": "Sets",
+    "level": "intermediate",
+    "python_version": "3.11+",
+    "question": "What mathematical set operations (union, intersection, difference) does Python support?",
+    "variations": [
+      "union and intersection of two sets",
+      "difference between two sets python",
+      "symmetric difference set",
+      "set operators | & - ^"
+    ],
+    "answer": "Sets support `a | b` (union), `a & b` (intersection), `a - b` (items in `a` not in `b`), and `a ^ b` (symmetric difference: items in either set but not both).",
+    "code": "a = {1, 2, 3}\nb = {2, 3, 4}\nprint('union:', a | b)\nprint('inter:', a & b)\nprint('diff:', a - b, 'sym:', a ^ b)",
+    "raises_error": false,
+    "related": [
+      "sets_001",
+      "sets_004"
+    ],
+    "source_url": "https://docs.python.org/3/library/stdtypes.html#set"
+  },
+  {
+    "id": "sets_004",
+    "topic": "Sets",
+    "level": "beginner",
+    "python_version": "3.11+",
+    "question": "What is the difference between remove() and discard() on a Python set?",
+    "variations": [
+      "remove item from set safely",
+      "set discard vs remove",
+      "avoid KeyError when removing from set",
+      "add and remove elements in set"
+    ],
+    "answer": "Both delete an item from a set, but `s.remove(x)` raises a `KeyError` if `x` is missing, whereas `s.discard(x)` does nothing if `x` is absent.",
+    "code": "nums = {1, 2, 3}\nnums.discard(99)  # no error\nnums.remove(2)\nprint(nums)",
+    "raises_error": false,
+    "related": [
+      "sets_001",
+      "errors_001"
+    ],
+    "source_url": "https://docs.python.org/3/library/stdtypes.html#frozenset.discard"
+  },
+  {
+    "id": "sets_005",
+    "topic": "Sets",
+    "level": "intermediate",
+    "python_version": "3.11+",
+    "question": "What is a frozenset in Python?",
+    "variations": [
+      "immutable set python",
+      "use set as dictionary key",
+      "frozenset vs set",
+      "nested sets in python"
+    ],
+    "answer": "A `frozenset` is an immutable version of a `set`. Because it cannot be changed after creation, it is hashable and can be used as a dictionary key or inside another set.",
+    "code": "pair = frozenset({'a', 'b'})\ngroups = {pair: 'pair_1'}\nprint(groups[frozenset({'b', 'a'})])",
+    "raises_error": false,
+    "related": [
+      "sets_001",
+      "dicts_010"
+    ],
+    "source_url": "https://docs.python.org/3/library/stdtypes.html#frozenset"
+  },
+  {
+    "id": "dicts_001",
+    "topic": "Dictionaries",
+    "level": "beginner",
+    "python_version": "3.11+",
+    "question": "What is a dictionary in Python?",
+    "variations": [
+      "define dictionary",
+      "how does a python dict work",
+      "key value pairs in python",
+      "create and access dict"
+    ],
+    "answer": "A dictionary (`dict`) stores key-value pairs inside `{}`. Keys must be unique and hashable, and dictionaries preserve insertion order (Python 3.7+) while offering fast lookups by key.",
+    "code": "student = {'name': 'Maya', 'grade': 'A'}\nstudent['year'] = 2\nprint(student['name'], student)",
+    "raises_error": false,
+    "related": [
+      "dicts_002",
+      "dicts_003",
+      "errors_001"
+    ],
+    "source_url": "https://docs.python.org/3/tutorial/datastructures.html#dictionaries"
+  },
+  {
+    "id": "dicts_002",
+    "topic": "Dictionaries",
+    "level": "intermediate",
+    "python_version": "3.11+",
+    "question": "How do I sort a dictionary by its keys or values?",
+    "variations": [
+      "sort dict by value",
+      "sort dictionary by key python",
+      "order dictionary items",
+      "sorted dict items lambda"
+    ],
+    "answer": "Use `sorted()` on `d.items()` with a `key` function, then convert back with `dict()`. Use `item[0]` to sort by key or `item[1]` to sort by value.",
+    "code": "prices = {'apple': 3, 'mango': 1, 'banana': 2}\nby_value = dict(sorted(prices.items(), key=lambda item: item[1]))\nprint(by_value)",
+    "raises_error": false,
+    "related": [
+      "dicts_001",
+      "lists_003",
+      "functions_009"
+    ],
+    "source_url": "https://docs.python.org/3/howto/sorting.html"
+  },
+  {
+    "id": "dicts_003",
+    "topic": "Dictionaries",
+    "level": "beginner",
+    "python_version": "3.11+",
+    "question": "How do dict.get() and setdefault() work?",
+    "variations": [
+      "access dict key safely without KeyError",
+      "default value for missing dictionary key",
+      "difference between d[key] and d.get(key)",
+      "setdefault method python dict"
+    ],
+    "answer": "`d.get(key, default)` returns the key's value if present, or `default` (`None` if omitted) without raising `KeyError`. `d.setdefault(key, default)` also inserts `default` into the dictionary if the key is missing.",
+    "code": "counts = {'a': 1}\nprint(counts.get('b', 0))\ncounts.setdefault('b', 0)\nprint(counts)",
+    "raises_error": false,
+    "related": [
+      "dicts_001",
+      "errors_001",
+      "dicts_007"
+    ],
+    "source_url": "https://docs.python.org/3/library/stdtypes.html#dict.get"
+  },
+  {
+    "id": "dicts_004",
+    "topic": "Dictionaries",
+    "level": "beginner",
+    "python_version": "3.11+",
+    "question": "How do I loop over keys, values, and items in a dictionary?",
+    "variations": [
+      "iterate through dictionary python",
+      "for key, value in dict.items()",
+      "loop over dict values",
+      "keys values items methods python"
+    ],
+    "answer": "Looping directly (`for k in d:`) iterates over keys. Use `d.values()` for values, and `for k, v in d.items():` when you need both key and value together.",
+    "code": "scores = {'Ada': 95, 'Sam': 88}\nfor name, score in scores.items():\n    print(f'{name}: {score}')",
+    "raises_error": false,
+    "related": [
+      "dicts_001",
+      "loops_001"
+    ],
+    "source_url": "https://docs.python.org/3/tutorial/datastructures.html#looping-techniques"
+  },
+  {
+    "id": "dicts_005",
+    "topic": "Dictionaries",
+    "level": "intermediate",
+    "python_version": "3.11+",
+    "question": "How do I merge two dictionaries in Python?",
+    "variations": [
+      "combine two dicts python",
+      "merge dictionaries | operator",
+      "dict.update vs pipe operator",
+      "join two dictionaries together"
+    ],
+    "answer": "In Python 3.9+, `d1 | d2` creates a new merged dictionary where keys in `d2` overwrite `d1`. To merge in place, use `d1.update(d2)` or `d1 |= d2`.",
+    "code": "defaults = {'theme': 'light', 'font': 14}\nuser = {'theme': 'dark'}\nmerged = defaults | user\nprint(merged)",
+    "raises_error": false,
+    "related": [
+      "dicts_001",
+      "dicts_006"
+    ],
+    "source_url": "https://docs.python.org/3/library/stdtypes.html#dict"
+  },
+  {
+    "id": "dicts_006",
+    "topic": "Dictionaries",
+    "level": "beginner",
+    "python_version": "3.11+",
+    "question": "How do I remove a key from a dictionary?",
+    "variations": [
+      "delete entry from dict python",
+      "dict.pop with default",
+      "popitem vs del on dictionary",
+      "remove key from dictionary safely"
+    ],
+    "answer": "`d.pop(key, default)` removes a key and returns its value (or `default` if absent). `del d[key]` deletes the key directly, and `d.popitem()` removes the last inserted `(key, value)` pair.",
+    "code": "cfg = {'host': 'localhost', 'port': 8000}\nport = cfg.pop('port')\nprint(port, cfg.pop('missing', None), cfg)",
+    "raises_error": false,
+    "related": [
+      "dicts_001",
+      "dicts_003"
+    ],
+    "source_url": "https://docs.python.org/3/library/stdtypes.html#dict.pop"
+  },
+  {
+    "id": "dicts_007",
+    "topic": "Dictionaries",
+    "level": "intermediate",
+    "python_version": "3.11+",
+    "question": "How does collections.defaultdict work?",
+    "variations": [
+      "defaultdict list or int example",
+      "group items into lists with defaultdict",
+      "avoid KeyError when grouping in dict",
+      "what is defaultdict in python"
+    ],
+    "answer": "`collections.defaultdict(factory)` automatically creates a default value (such as `list()` or `int()`) whenever you access a missing key, simplifying grouping and counting.",
+    "code": "from collections import defaultdict\ngroups = defaultdict(list)\nfor word in ['ant', 'apple', 'bat']:\n    groups[word[0]].append(word)\nprint(dict(groups))",
+    "raises_error": false,
+    "related": [
+      "dicts_003",
+      "dicts_008"
+    ],
+    "source_url": "https://docs.python.org/3/library/collections.html#collections.defaultdict"
+  },
+  {
+    "id": "dicts_008",
+    "topic": "Dictionaries",
+    "level": "intermediate",
+    "python_version": "3.11+",
+    "question": "How do I count frequencies with collections.Counter?",
+    "variations": [
+      "count occurrences in list python",
+      "Counter most_common example",
+      "frequency dictionary python",
+      "word count with Counter"
+    ],
+    "answer": "`collections.Counter` is a dict subclass built for counting hashable items. Pass any iterable to count frequencies and call `.most_common(n)` for the top counts.",
+    "code": "from collections import Counter\ncounts = Counter(['a', 'b', 'a', 'c', 'a', 'b'])\nprint(counts.most_common(2))",
+    "raises_error": false,
+    "related": [
+      "dicts_007",
+      "strings_012"
+    ],
+    "source_url": "https://docs.python.org/3/library/collections.html#collections.Counter"
+  },
+  {
+    "id": "dicts_009",
+    "topic": "Dictionaries",
+    "level": "beginner",
+    "python_version": "3.11+",
+    "question": "How do nested dictionaries work in Python?",
+    "variations": [
+      "dictionary inside dictionary python",
+      "access value in nested dict",
+      "safely read nested dict keys",
+      "json like nested dict"
+    ],
+    "answer": "A dictionary's values can themselves be dictionaries or lists. Access inner keys by chaining brackets (`d['user']['name']`) or chaining `.get()` safely.",
+    "code": "users = {'u1': {'name': 'Ada', 'role': 'admin'}}\nprint(users['u1']['name'])\nprint(users.get('u2', {}).get('name', 'Guest'))",
+    "raises_error": false,
+    "related": [
+      "dicts_001",
+      "dicts_003",
+      "files_004"
+    ],
+    "source_url": "https://docs.python.org/3/tutorial/datastructures.html#dictionaries"
+  },
+  {
+    "id": "dicts_010",
+    "topic": "Dictionaries",
+    "level": "intermediate",
+    "python_version": "3.11+",
+    "question": "What types can be used as dictionary keys in Python?",
+    "variations": [
+      "why cant a list be a dict key",
+      "hashable types in python",
+      "can tuple be a dictionary key",
+      "unhashable type list error"
+    ],
+    "answer": "Dictionary keys must be hashable (usually immutable types like `str`, `int`, `float`, `bool`, or tuples containing only hashable items). Mutable types like `list`, `set`, or `dict` cannot be keys.",
+    "code": "grid_notes = {(0, 0): 'origin', (1, 2): 'target'}\nprint(grid_notes[(1, 2)])",
+    "raises_error": false,
+    "related": [
+      "dicts_001",
+      "tuples_001",
+      "sets_005"
+    ],
+    "source_url": "https://docs.python.org/3/glossary.html#term-hashable"
+  },
+  {
+    "id": "functions_001",
+    "topic": "Functions",
+    "level": "beginner",
+    "python_version": "3.11+",
+    "question": "How do I define and call a function in Python?",
+    "variations": [
+      "def keyword in python",
+      "how to write a function",
+      "function parameters and return value",
+      "create reusable func python"
+    ],
+    "answer": "Define a function with `def name(parameters):` and send back a result using `return`. Without `return`, a function returns `None` by default.",
+    "code": "def greet(name='Learner'):\n    return f'Hello, {name}!'\n\nprint(greet('Sam'))",
+    "raises_error": false,
+    "related": [
+      "functions_002",
+      "functions_003",
+      "functions_004"
+    ],
+    "source_url": "https://docs.python.org/3/tutorial/controlflow.html#defining-functions"
+  },
+  {
+    "id": "functions_002",
+    "topic": "Functions",
+    "level": "intermediate",
+    "python_version": "3.11+",
+    "question": "What do *args and **kwargs mean in Python functions?",
+    "variations": [
+      "explain *args and **kwargs",
+      "variable number of arguments python",
+      "pass arbitrary positional and keyword arguments",
+      "what is *args **kwargs"
+    ],
+    "answer": "`*args` collects extra positional arguments into a tuple, while `**kwargs` collects extra keyword arguments into a dictionary. They let a function accept a flexible number of inputs.",
+    "code": "def summary(*args, **kwargs):\n    print('args:', args)\n    print('kwargs:', kwargs)\n\nsummary(1, 2, topic='Python', level='intro')",
+    "raises_error": false,
+    "related": [
+      "functions_001",
+      "tuples_001",
+      "dicts_001"
+    ],
+    "source_url": "https://docs.python.org/3/tutorial/controlflow.html#arbitrary-argument-lists"
+  },
+  {
+    "id": "functions_003",
+    "topic": "Functions",
+    "level": "beginner",
+    "python_version": "3.11+",
+    "question": "What is the difference between positional and keyword arguments?",
+    "variations": [
+      "positional vs keyword arguments python",
+      "named arguments in function call",
+      "argument order in python functions",
+      "unpack dict with ** into function"
+    ],
+    "answer": "Positional arguments match parameters by order, while keyword arguments specify `name=value` in any order after positional ones. You can also unpack a list with `*` or a dict with `**` when calling.",
+    "code": "def power(base, exp):\n    return base ** exp\n\nprint(power(2, 3), power(exp=3, base=2))",
+    "raises_error": false,
+    "related": [
+      "functions_001",
+      "functions_002",
+      "functions_005"
+    ],
+    "source_url": "https://docs.python.org/3/tutorial/controlflow.html#keyword-arguments"
+  },
+  {
+    "id": "functions_004",
+    "topic": "Functions",
+    "level": "intermediate",
+    "python_version": "3.11+",
+    "question": "Why should you avoid mutable default arguments like def f(items=[])?",
+    "variations": [
+      "mutable default argument pitfall python",
+      "why does default list keep growing between calls",
+      "default parameter None pattern",
+      "def add_item(x, items=[]) bug"
+    ],
+    "answer": "Default parameter values are evaluated only once when the `def` statement runs, so a mutable default like `[]` is shared across every call. Use `None` as the default and create a fresh list inside the function.",
+    "code": "def add_item(x, items=None):\n    if items is None:\n        items = []\n    items.append(x)\n    return items\n\nprint(add_item(1), add_item(2))",
+    "raises_error": false,
+    "related": [
+      "functions_001",
+      "datatypes_003"
+    ],
+    "source_url": "https://docs.python.org/3/tutorial/controlflow.html#default-argument-values"
+  },
+  {
+    "id": "functions_005",
+    "topic": "Functions",
+    "level": "intermediate",
+    "python_version": "3.11+",
+    "question": "What do / and * mean in a Python function signature?",
+    "variations": [
+      "positional only and keyword only arguments",
+      "slash / and star * in def parameters",
+      "force keyword arguments in python",
+      "def func(a, /, b, *, c) explained"
+    ],
+    "answer": "Parameters before `/` are positional-only, parameters after `*` are keyword-only, and parameters between them can be passed either way.",
+    "code": "def configure(host, /, port=8000, *, debug=False):\n    return f'{host}:{port} debug={debug}'\n\nprint(configure('localhost', 5000, debug=True))",
+    "raises_error": false,
+    "related": [
+      "functions_003",
+      "functions_002"
+    ],
+    "source_url": "https://docs.python.org/3/tutorial/controlflow.html#special-parameters"
+  },
+  {
+    "id": "functions_006",
+    "topic": "Functions",
+    "level": "beginner",
+    "python_version": "3.11+",
+    "question": "How can a Python function return multiple values?",
+    "variations": [
+      "return two values from a function",
+      "unpack function return values",
+      "return tuple from function python",
+      "multiple return values python"
+    ],
+    "answer": "Write `return a, b` separated by commas. Python packs them into a tuple, and callers can unpack them directly into separate variables.",
+    "code": "def min_max(nums):\n    return min(nums), max(nums)\n\nlow, high = min_max([4, 1, 9])\nprint(low, high)",
+    "raises_error": false,
+    "related": [
+      "tuples_003",
+      "functions_001"
+    ],
+    "source_url": "https://docs.python.org/3/tutorial/datastructures.html#tuples-and-sequences"
+  },
+  {
+    "id": "functions_007",
+    "topic": "Scope",
+    "level": "intermediate",
+    "python_version": "3.11+",
+    "question": "How does variable scope (the LEGB rule) work in Python?",
+    "variations": [
+      "local vs global scope python",
+      "what is LEGB rule in python",
+      "how python resolves variable names",
+      "enclosing and built-in scope"
+    ],
+    "answer": "Python looks up variable names in **LEGB** order: **L**ocal (current function), **E**nclosing (outer functions), **G**lobal (module level), and **B**uilt-in (`len`, `print`, etc.).",
+    "code": "x = 'global'\ndef outer():\n    x = 'enclosing'\n    def inner():\n        print(x)\n    inner()\nouter()",
+    "raises_error": false,
+    "related": [
+      "functions_008",
+      "errors_012"
+    ],
+    "source_url": "https://docs.python.org/3/tutorial/classes.html#python-scopes-and-namespaces"
+  },
+  {
+    "id": "functions_008",
+    "topic": "Scope",
+    "level": "intermediate",
+    "python_version": "3.11+",
+    "question": "What is the difference between global and nonlocal keywords?",
+    "variations": [
+      "modify global variable inside function",
+      "nonlocal keyword in nested function",
+      "global vs nonlocal python",
+      "rebind enclosing variable python"
+    ],
+    "answer": "`global` lets a function rebind a module-level variable, whereas `nonlocal` lets a nested function rebind a variable in its nearest enclosing function scope.",
+    "code": "def make_counter():\n    count = 0\n    def inc():\n        nonlocal count\n        count += 1\n        return count\n    return inc\n\nc = make_counter()\nprint(c(), c())",
+    "raises_error": false,
+    "related": [
+      "functions_007",
+      "functions_013",
+      "errors_012"
+    ],
+    "source_url": "https://docs.python.org/3/reference/simple_stmts.html#the-nonlocal-statement"
+  },
+  {
+    "id": "functions_009",
+    "topic": "Functions",
+    "level": "intermediate",
+    "python_version": "3.11+",
+    "question": "What is a lambda function in Python and when should I use it?",
+    "variations": [
+      "anonymous function lambda python",
+      "lambda syntax and example",
+      "lambda with sorted key",
+      "one line function python"
+    ],
+    "answer": "`lambda args: expression` creates a small anonymous single-expression function. It is most useful inline as a short `key` function in `sorted()`, `min()`, or `max()`.",
+    "code": "pairs = [('b', 2), ('a', 1), ('c', 3)]\nprint(sorted(pairs, key=lambda p: p[1]))",
+    "raises_error": false,
+    "related": [
+      "dicts_002",
+      "functions_010",
+      "functions_001"
+    ],
+    "source_url": "https://docs.python.org/3/tutorial/controlflow.html#lambda-expressions"
+  },
+  {
+    "id": "functions_010",
+    "topic": "Functions",
+    "level": "intermediate",
+    "python_version": "3.11+",
+    "question": "How do map() and filter() work in Python?",
+    "variations": [
+      "map function over list python",
+      "filter list with function",
+      "map and filter vs list comprehension",
+      "apply function to every item"
+    ],
+    "answer": "`map(func, iterable)` applies `func` lazily to every item, and `filter(pred, iterable)` keeps items where `pred(item)` is truthy. In Python, list comprehensions are often preferred for readability.",
+    "code": "nums = [1, 2, 3, 4]\ndoubled = list(map(lambda x: x * 2, nums))\nevens = list(filter(lambda x: x % 2 == 0, nums))\nprint(doubled, evens)",
+    "raises_error": false,
+    "related": [
+      "functions_009",
+      "comprehensions_001"
+    ],
+    "source_url": "https://docs.python.org/3/library/functions.html#map"
+  },
+  {
+    "id": "functions_011",
+    "topic": "Functions",
+    "level": "intermediate",
+    "python_version": "3.11+",
+    "question": "How does recursion work in Python?",
+    "variations": [
+      "recursive function example python",
+      "base case in recursion",
+      "factorial recursion python",
+      "function calling itself"
+    ],
+    "answer": "A recursive function calls itself on a smaller subproblem until it hits a **base case** that stops further calls. Without a reachable base case, Python raises `RecursionError`.",
+    "code": "def factorial(n):\n    if n <= 1:\n        return 1\n    return n * factorial(n - 1)\n\nprint(factorial(5))",
+    "raises_error": false,
+    "related": [
+      "errors_013",
+      "functions_015"
+    ],
+    "source_url": "https://docs.python.org/3/library/sys.html#sys.getrecursionlimit"
+  },
+  {
+    "id": "functions_012",
+    "topic": "Functions",
+    "level": "intermediate",
+    "python_version": "3.11+",
+    "question": "What does it mean that functions are first-class objects in Python?",
+    "variations": [
+      "pass function as argument python",
+      "store function in variable or dict",
+      "return function from another function",
+      "first class functions python"
+    ],
+    "answer": "Functions in Python are objects: you can assign them to variables, store them in lists or dictionaries, pass them as arguments, and return them from other functions.",
+    "code": "def shout(text): return text.upper()\ndef apply(fn, value): return fn(value)\n\nprint(apply(shout, 'pypal'))",
+    "raises_error": false,
+    "related": [
+      "decorators_001",
+      "functions_013"
+    ],
+    "source_url": "https://docs.python.org/3/reference/datamodel.html"
+  },
+  {
+    "id": "functions_013",
+    "topic": "Functions",
+    "level": "advanced",
+    "python_version": "3.11+",
+    "question": "What is a closure in Python?",
+    "variations": [
+      "explain closures in python",
+      "inner function remembers outer variable",
+      "factory function closure python",
+      "how closures work"
+    ],
+    "answer": "A closure is an inner function that remembers and accesses variables from its enclosing function's scope even after the outer function has finished executing.",
+    "code": "def multiplier(factor):\n    def multiply(x):\n        return x * factor\n    return multiply\n\ntimes3 = multiplier(3)\nprint(times3(10))",
+    "raises_error": false,
+    "related": [
+      "functions_008",
+      "decorators_001"
+    ],
+    "source_url": "https://docs.python.org/3/reference/executionmodel.html#resolution-of-names"
+  },
+  {
+    "id": "functions_014",
+    "topic": "Functions",
+    "level": "intermediate",
+    "python_version": "3.11+",
+    "question": "How do type hints (annotations) work on Python functions?",
+    "variations": [
+      "python type annotations syntax",
+      "specify parameter and return types",
+      "union type int | str python 3.10",
+      "are python type hints enforced at runtime"
+    ],
+    "answer": "Type hints (`param: type -> return_type`) document expected types for editors and static checkers like `mypy` or `pyright`. Python stores them as metadata but does not enforce them at runtime.",
+    "code": "def format_id(val: int | str) -> str:\n    return f'ID-{val}'\n\nprint(format_id(42))",
+    "raises_error": false,
+    "related": [
+      "functions_001",
+      "datatypes_001"
+    ],
+    "source_url": "https://docs.python.org/3/library/typing.html"
+  },
+  {
+    "id": "functions_015",
+    "topic": "Functions",
+    "level": "advanced",
+    "python_version": "3.11+",
+    "question": "How do I cache function results with functools.lru_cache or cache?",
+    "variations": [
+      "memoization in python",
+      "functools.cache decorator",
+      "speed up recursive function with lru_cache",
+      "cache function return values"
+    ],
+    "answer": "`@functools.cache` (or `@lru_cache(maxsize=...)`) caches a function's return value for given hashable arguments, dramatically speeding up repeated calls such as recursive Fibonacci.",
+    "code": "from functools import cache\n\n@cache\ndef fib(n):\n    return n if n < 2 else fib(n - 1) + fib(n - 2)\n\nprint(fib(30))",
+    "raises_error": false,
+    "related": [
+      "functions_011",
+      "decorators_001"
+    ],
+    "source_url": "https://docs.python.org/3/library/functools.html#functools.cache"
+  },
+  {
+    "id": "functions_016",
+    "topic": "Functions",
+    "level": "advanced",
+    "python_version": "3.11+",
+    "question": "What does functools.partial do?",
+    "variations": [
+      "freeze some arguments of a function",
+      "functools partial example",
+      "create specialized function from general function",
+      "partial application python"
+    ],
+    "answer": "`functools.partial(func, *args, **kwargs)` returns a new callable with certain positional or keyword arguments pre-filled.",
+    "code": "from functools import partial\nbase2 = partial(int, base=2)\nprint(base2('1010'))",
+    "raises_error": false,
+    "related": [
+      "functions_012",
+      "functions_015"
+    ],
+    "source_url": "https://docs.python.org/3/library/functools.html#functools.partial"
+  },
+  {
+    "id": "comprehensions_001",
+    "topic": "Comprehensions",
+    "level": "intermediate",
+    "python_version": "3.11+",
+    "question": "What is a list comprehension in Python?",
+    "variations": [
+      "list comprehension syntax and example",
+      "build a list in one line",
+      "filter and transform list with comprehension",
+      "pythonic replacement for loop append"
+    ],
+    "answer": "A list comprehension builds a new list concisely using `[expression for item in iterable if condition]`. It is often clearer and faster than appending inside a `for` loop.",
+    "code": "squares = [n * n for n in range(1, 6) if n % 2 == 1]\nprint(squares)",
+    "raises_error": false,
+    "related": [
+      "comprehensions_002",
+      "comprehensions_005",
+      "lists_001"
+    ],
+    "source_url": "https://docs.python.org/3/tutorial/datastructures.html#list-comprehensions"
+  },
+  {
+    "id": "comprehensions_002",
+    "topic": "Comprehensions",
+    "level": "intermediate",
+    "python_version": "3.11+",
+    "question": "How do dictionary comprehensions work in Python?",
+    "variations": [
+      "dict comprehension syntax",
+      "build dictionary in one line",
+      "invert dictionary keys and values",
+      "create dict from list with comprehension"
+    ],
+    "answer": "A dictionary comprehension creates a new dict using `{key_expr: val_expr for item in iterable if condition}`.",
+    "code": "words = ['python', 'nlp']\nlengths = {w: len(w) for w in words}\nprint(lengths)",
+    "raises_error": false,
+    "related": [
+      "comprehensions_001",
+      "dicts_001"
+    ],
+    "source_url": "https://docs.python.org/3/tutorial/datastructures.html#dictionaries"
+  },
+  {
+    "id": "comprehensions_003",
+    "topic": "Comprehensions",
+    "level": "intermediate",
+    "python_version": "3.11+",
+    "question": "How do set comprehensions work in Python?",
+    "variations": [
+      "set comprehension syntax",
+      "create unique set with comprehension",
+      "curly braces comprehension without colon",
+      "unique transformed items comprehension"
+    ],
+    "answer": "A set comprehension uses curly braces without a colon: `{expr for item in iterable if condition}`, producing a set of unique values.",
+    "code": "words = ['Apple', 'ant', 'Banana']\ninitials = {w[0].lower() for w in words}\nprint(sorted(initials))",
+    "raises_error": false,
+    "related": [
+      "sets_001",
+      "comprehensions_001"
+    ],
+    "source_url": "https://docs.python.org/3/tutorial/datastructures.html#sets"
+  },
+  {
+    "id": "comprehensions_004",
+    "topic": "Comprehensions",
+    "level": "intermediate",
+    "python_version": "3.11+",
+    "question": "How do I flatten a 2D list using a nested list comprehension?",
+    "variations": [
+      "nested list comprehension order",
+      "flatten list of lists python",
+      "two for clauses in list comprehension",
+      "convert matrix to flat list"
+    ],
+    "answer": "In a nested comprehension, the `for` clauses appear in the same left-to-right order as ordinary nested `for` loops: `[x for row in matrix for x in row]`.",
+    "code": "matrix = [[1, 2], [3, 4]]\nflat = [cell for row in matrix for cell in row]\nprint(flat)",
+    "raises_error": false,
+    "related": [
+      "comprehensions_001",
+      "loops_008"
+    ],
+    "source_url": "https://docs.python.org/3/tutorial/datastructures.html#nested-list-comprehensions"
+  },
+  {
+    "id": "comprehensions_005",
+    "topic": "Comprehensions",
+    "level": "intermediate",
+    "python_version": "3.11+",
+    "question": "How do I use if-else inside a list comprehension?",
+    "variations": [
+      "if else in list comprehension",
+      "where does else go in comprehension",
+      "conditional expression inside comprehension",
+      "transform items differently based on condition"
+    ],
+    "answer": "To filter items out, put `if` at the end (`[x for x in seq if cond]`). To choose between two values for every item, put `a if cond else b` *before* `for`.",
+    "code": "labels = ['even' if n % 2 == 0 else 'odd' for n in range(4)]\nprint(labels)",
+    "raises_error": false,
+    "related": [
+      "comprehensions_001",
+      "control_002"
+    ],
+    "source_url": "https://docs.python.org/3/tutorial/datastructures.html#list-comprehensions"
+  },
+  {
+    "id": "iterators_001",
+    "topic": "Iterators",
+    "level": "intermediate",
+    "python_version": "3.11+",
+    "question": "What is the difference between an iterable and an iterator?",
+    "variations": [
+      "iterable vs iterator python",
+      "iter() and next() functions",
+      "why can an iterator only be looped once",
+      "how for loop works under the hood"
+    ],
+    "answer": "An **iterable** (like a list or string) can produce an iterator via `iter(obj)`. An **iterator** remembers its position and returns the next item on `next(it)` until it raises `StopIteration`.",
+    "code": "nums = [10, 20]\nit = iter(nums)\nprint(next(it), next(it), next(it, 'done'))",
+    "raises_error": false,
+    "related": [
+      "iterators_002",
+      "generators_001",
+      "errors_016"
+    ],
+    "source_url": "https://docs.python.org/3/glossary.html#term-iterator"
+  },
+  {
+    "id": "iterators_002",
+    "topic": "Iterators",
+    "level": "advanced",
+    "python_version": "3.11+",
+    "question": "How do I create a custom iterator class in Python?",
+    "variations": [
+      "implement __iter__ and __next__",
+      "custom iterator protocol python",
+      "make class iterable in python",
+      "raise StopIteration in __next__"
+    ],
+    "answer": "Implement `__iter__(self)` (usually returning `self`) and `__next__(self)` (returning the next item or raising `StopIteration` when finished).",
+    "code": "class CountDown:\n    def __init__(self, start):\n        self.n = start\n    def __iter__(self):\n        return self\n    def __next__(self):\n        if self.n <= 0:\n            raise StopIteration\n        val = self.n\n        self.n -= 1\n        return val\n\nprint(list(CountDown(3)))",
+    "raises_error": false,
+    "related": [
+      "iterators_001",
+      "generators_001"
+    ],
+    "source_url": "https://docs.python.org/3/tutorial/classes.html#iterators"
+  },
+  {
+    "id": "iterators_003",
+    "topic": "Iterators",
+    "level": "intermediate",
+    "python_version": "3.11+",
+    "question": "What are useful functions in the itertools module?",
+    "variations": [
+      "itertools chain islice product",
+      "slice an iterator without converting to list",
+      "cartesian product in python",
+      "combine multiple iterables lazily"
+    ],
+    "answer": "`itertools` provides memory-efficient iterator building blocks such as `chain()` (concatenate iterables), `islice()` (slice an iterator), and `product()` (Cartesian product).",
+    "code": "from itertools import chain, islice\ncombined = chain([1, 2], [3, 4, 5])\nprint(list(islice(combined, 1, 4)))",
+    "raises_error": false,
+    "related": [
+      "iterators_001",
+      "generators_001"
+    ],
+    "source_url": "https://docs.python.org/3/library/itertools.html"
+  },
+  {
+    "id": "generators_001",
+    "topic": "Generators",
+    "level": "intermediate",
+    "python_version": "3.11+",
+    "question": "What is a generator and how does yield work in Python?",
+    "variations": [
+      "generator function with yield",
+      "yield vs return python",
+      "lazy evaluation with generators",
+      "why use generators instead of lists"
+    ],
+    "answer": "A function containing `yield` becomes a generator. Instead of computing and storing all values in memory at once like `return`, `yield` pauses the function and produces one value at a time on demand.",
+    "code": "def squares(n):\n    for i in range(1, n + 1):\n        yield i * i\n\nprint(list(squares(4)))",
+    "raises_error": false,
+    "related": [
+      "generators_002",
+      "iterators_001"
+    ],
+    "source_url": "https://docs.python.org/3/tutorial/classes.html#generators"
+  },
+  {
+    "id": "generators_002",
+    "topic": "Generators",
+    "level": "intermediate",
+    "python_version": "3.11+",
+    "question": "What is a generator expression in Python?",
+    "variations": [
+      "parentheses comprehension generator expression",
+      "list comprehension vs generator expression",
+      "memory efficient sum over comprehension",
+      "(x for x in range) syntax"
+    ],
+    "answer": "A generator expression looks like a list comprehension wrapped in parentheses `(x * x for x in seq)`. It yields items lazily one by one without building a list in memory.",
+    "code": "total = sum(n * n for n in range(1, 5))\nprint(total)",
+    "raises_error": false,
+    "related": [
+      "generators_001",
+      "comprehensions_001"
+    ],
+    "source_url": "https://docs.python.org/3/tutorial/classes.html#generator-expressions"
+  },
+  {
+    "id": "generators_003",
+    "topic": "Generators",
+    "level": "advanced",
+    "python_version": "3.11+",
+    "question": "What does yield from do in a Python generator?",
+    "variations": [
+      "delegate to subgenerator yield from",
+      "flatten nested generator with yield from",
+      "difference between yield and yield from",
+      "yield from iterable python"
+    ],
+    "answer": "`yield from iterable` delegates iteration directly to another iterable or sub-generator, yielding each of its values cleanly without writing an inner `for` loop.",
+    "code": "def combine(*iterables):\n    for it in iterables:\n        yield from it\n\nprint(list(combine([1, 2], (3, 4))))",
+    "raises_error": false,
+    "related": [
+      "generators_001",
+      "iterators_003"
+    ],
+    "source_url": "https://docs.python.org/3/whatsnew/3.3.html#pep-380"
+  },
+  {
+    "id": "decorators_001",
+    "topic": "Decorators",
+    "level": "intermediate",
+    "python_version": "3.11+",
+    "question": "What is a decorator in Python and how does @ syntax work?",
+    "variations": [
+      "explain python decorators",
+      "how to write a simple decorator",
+      "what does @ symbol above def mean",
+      "wrap a function with another function"
+    ],
+    "answer": "A decorator is a function that takes another function and returns a wrapped version to add behavior (like logging or timing) without editing the original code. `@dec` above `def f():` is shorthand for `f = dec(f)`.",
+    "code": "def announce(fn):\n    def wrapper(*args, **kwargs):\n        print('Calling', fn.__name__)\n        return fn(*args, **kwargs)\n    return wrapper\n\n@announce\ndef add(a, b): return a + b\n\nprint(add(2, 3))",
+    "raises_error": false,
+    "related": [
+      "decorators_002",
+      "functions_012",
+      "functions_013"
+    ],
+    "source_url": "https://docs.python.org/3/glossary.html#term-decorator"
+  },
+  {
+    "id": "decorators_002",
+    "topic": "Decorators",
+    "level": "advanced",
+    "python_version": "3.11+",
+    "question": "Why should decorators use @functools.wraps?",
+    "variations": [
+      "preserve function name and docstring in decorator",
+      "functools.wraps example",
+      "why does __name__ become wrapper",
+      "keep metadata on decorated function"
+    ],
+    "answer": "Without `@functools.wraps(fn)`, a decorated function loses its original `__name__` and `__doc__` (showing `'wrapper'` instead). `@wraps(fn)` copies that metadata onto the wrapper.",
+    "code": "from functools import wraps\n\ndef tag(fn):\n    @wraps(fn)\n    def wrapper(*args, **kwargs):\n        return fn(*args, **kwargs)\n    return wrapper\n\n@tag\ndef hello():\n    \"\"\"Say hi.\"\"\"\n    return 'hi'\n\nprint(hello.__name__, '|', hello.__doc__)",
+    "raises_error": false,
+    "related": [
+      "decorators_001",
+      "io_003"
+    ],
+    "source_url": "https://docs.python.org/3/library/functools.html#functools.wraps"
+  },
+  {
+    "id": "decorators_003",
+    "topic": "Decorators",
+    "level": "advanced",
+    "python_version": "3.11+",
+    "question": "How do I write a decorator that accepts arguments?",
+    "variations": [
+      "parameterized decorator python",
+      "decorator with arguments @repeat(3)",
+      "three nested functions decorator",
+      "pass options to decorator"
+    ],
+    "answer": "A decorator with arguments is a factory function that takes the arguments and returns the actual decorator, which then takes the target function and returns the wrapper.",
+    "code": "from functools import wraps\n\ndef repeat(times):\n    def decorator(fn):\n        @wraps(fn)\n        def wrapper(*args, **kwargs):\n            return [fn(*args, **kwargs) for _ in range(times)]\n        return wrapper\n    return decorator\n\n@repeat(3)\ndef ping(): return 'ok'\n\nprint(ping())",
+    "raises_error": false,
+    "related": [
+      "decorators_001",
+      "decorators_002"
+    ],
+    "source_url": "https://docs.python.org/3/glossary.html#term-decorator"
+  },
+  {
+    "id": "oop_001",
+    "topic": "Object-Oriented Programming",
+    "level": "intermediate",
+    "python_version": "3.11+",
+    "question": "How do classes and __init__ work in Python?",
+    "variations": [
+      "define a class in python",
+      "what is __init__ and self",
+      "object oriented programming class example",
+      "create object from class python"
+    ],
+    "answer": "A `class` is a blueprint for creating objects that bundle data and methods. `__init__` initializes a newly created instance, and `self` refers to that specific instance.",
+    "code": "class Book:\n    def __init__(self, title):\n        self.title = title\n\n    def describe(self):\n        return f'Book: {self.title}'\n\nb = Book('Fluent Python')\nprint(b.describe())",
+    "raises_error": false,
+    "related": [
+      "oop_002",
+      "oop_003",
+      "oop_007"
+    ],
+    "source_url": "https://docs.python.org/3/tutorial/classes.html"
+  },
+  {
+    "id": "oop_002",
+    "topic": "Object-Oriented Programming",
+    "level": "intermediate",
+    "python_version": "3.11+",
+    "question": "What is the difference between class attributes and instance attributes?",
+    "variations": [
+      "class variable vs instance variable python",
+      "attribute shared across all instances",
+      "mutable class attribute pitfall",
+      "self.x vs Class.x"
+    ],
+    "answer": "Class attributes are defined directly inside the class body and shared by all instances, while instance attributes are set on `self` (usually in `__init__`) and belong to each object individually.",
+    "code": "class Dog:\n    species = 'Canis'  # class attribute\n    def __init__(self, name):\n        self.name = name  # instance attribute\n\nd1, d2 = Dog('Rex'), Dog('Luna')\nprint(d1.species, d1.name, d2.name)",
+    "raises_error": false,
+    "related": [
+      "oop_001",
+      "oop_005"
+    ],
+    "source_url": "https://docs.python.org/3/tutorial/classes.html#class-and-instance-variables"
+  },
+  {
+    "id": "oop_003",
+    "topic": "Object-Oriented Programming",
+    "level": "intermediate",
+    "python_version": "3.11+",
+    "question": "How do inheritance and super() work in Python?",
+    "variations": [
+      "inherit from parent class python",
+      "call parent __init__ with super()",
+      "subclass and base class example",
+      "what does super() do"
+    ],
+    "answer": "A subclass inherits methods and attributes from a parent class by listing it in parentheses: `class Child(Parent):`. Use `super()` to call the parent's method or `__init__` cleanly.",
+    "code": "class Animal:\n    def __init__(self, name):\n        self.name = name\n\nclass Cat(Animal):\n    def __init__(self, name, indoor=True):\n        super().__init__(name)\n        self.indoor = indoor\n\nc = Cat('Milo')\nprint(c.name, c.indoor)",
+    "raises_error": false,
+    "related": [
+      "oop_001",
+      "oop_004",
+      "oop_010"
+    ],
+    "source_url": "https://docs.python.org/3/tutorial/classes.html#inheritance"
+  },
+  {
+    "id": "oop_004",
+    "topic": "Object-Oriented Programming",
+    "level": "intermediate",
+    "python_version": "3.11+",
+    "question": "How do method overriding and polymorphism work in Python?",
+    "variations": [
+      "override parent method in subclass",
+      "polymorphism duck typing python",
+      "same method name different behavior classes",
+      "method overriding example"
+    ],
+    "answer": "A subclass can redefine a method from its parent class (method overriding). Polymorphism lets different classes respond to the same method name in their own way.",
+    "code": "class Circle:\n    def area(self): return 3.14\nclass Square:\n    def area(self): return 4.0\n\nfor shape in (Circle(), Square()):\n    print(shape.area())",
+    "raises_error": false,
+    "related": [
+      "oop_003",
+      "oop_011"
+    ],
+    "source_url": "https://docs.python.org/3/tutorial/classes.html#inheritance"
+  },
+  {
+    "id": "oop_005",
+    "topic": "Object-Oriented Programming",
+    "level": "intermediate",
+    "python_version": "3.11+",
+    "question": "What is the difference between @classmethod and @staticmethod?",
+    "variations": [
+      "classmethod vs staticmethod python",
+      "when to use cls vs staticmethod",
+      "alternative constructor with classmethod",
+      "instance method vs classmethod vs staticmethod"
+    ],
+    "answer": "An instance method receives `self`. A `@classmethod` receives the class `cls` (great for alternative constructors), while a `@staticmethod` receives neither `self` nor `cls` and acts like a namespaced helper function.",
+    "code": "class User:\n    def __init__(self, name): self.name = name\n    @classmethod\n    def from_email(cls, email): return cls(email.split('@')[0])\n    @staticmethod\n    def is_valid_email(s): return '@' in s\n\nu = User.from_email('ada@py.org')\nprint(u.name, User.is_valid_email('ada@py.org'))",
+    "raises_error": false,
+    "related": [
+      "oop_001",
+      "oop_002"
+    ],
+    "source_url": "https://docs.python.org/3/library/functions.html#classmethod"
+  },
+  {
+    "id": "oop_006",
+    "topic": "Object-Oriented Programming",
+    "level": "intermediate",
+    "python_version": "3.11+",
+    "question": "How does @property work for getters and setters in Python?",
+    "variations": [
+      "python @property getter and setter",
+      "validate attribute assignment in class",
+      "computed attribute with property",
+      "read only property python"
+    ],
+    "answer": "`@property` lets you access a method like an attribute (`obj.temp`), and an optional `@temp.setter` validates or transforms values when assigned (`obj.temp = ...`).",
+    "code": "class Celsius:\n    def __init__(self, temp): self.temp = temp\n    @property\n    def temp(self): return self._temp\n    @temp.setter\n    def temp(self, value):\n        if value < -273.15: raise ValueError('Too cold')\n        self._temp = value\n\nc = Celsius(25)\nprint(c.temp)",
+    "raises_error": false,
+    "related": [
+      "oop_001",
+      "oop_009"
+    ],
+    "source_url": "https://docs.python.org/3/library/functions.html#property"
+  },
+  {
+    "id": "oop_007",
+    "topic": "Object-Oriented Programming",
+    "level": "intermediate",
+    "python_version": "3.11+",
+    "question": "What is the difference between __str__ and __repr__?",
+    "variations": [
+      "__str__ vs __repr__ python",
+      "custom string representation of object",
+      "how print() formats an object",
+      "dunder str and repr"
+    ],
+    "answer": "`__str__` provides a friendly, readable string for end users (`print(obj)` and `str(obj)`), while `__repr__` provides an unambiguous developer representation (`repr(obj)` and interactive debugging).",
+    "code": "class Point:\n    def __init__(self, x, y): self.x, self.y = x, y\n    def __repr__(self): return f'Point({self.x!r}, {self.y!r})'\n    def __str__(self): return f'({self.x}, {self.y})'\n\np = Point(2, 5)\nprint(str(p), repr(p))",
+    "raises_error": false,
+    "related": [
+      "oop_001",
+      "oop_008"
+    ],
+    "source_url": "https://docs.python.org/3/reference/datamodel.html#object.__repr__"
+  },
+  {
+    "id": "oop_008",
+    "topic": "Object-Oriented Programming",
+    "level": "advanced",
+    "python_version": "3.11+",
+    "question": "What are dunder (magic) methods like __len__, __eq__, and __add__?",
+    "variations": [
+      "operator overloading in python",
+      "magic methods dunder methods",
+      "customize == and len() on class",
+      "how to implement __eq__ and __add__"
+    ],
+    "answer": "Dunder (double-underscore) methods let your classes integrate with Python's syntax and built-ins: `__len__` powers `len()`, `__eq__` powers `==`, and `__add__` powers `+`.",
+    "code": "class Bag:\n    def __init__(self, items): self.items = list(items)\n    def __len__(self): return len(self.items)\n    def __eq__(self, other): return isinstance(other, Bag) and self.items == other.items\n\nprint(len(Bag([1, 2])), Bag([1]) == Bag([1]))",
+    "raises_error": false,
+    "related": [
+      "oop_007",
+      "oop_001"
+    ],
+    "source_url": "https://docs.python.org/3/reference/datamodel.html#special-method-names"
+  },
+  {
+    "id": "oop_009",
+    "topic": "Object-Oriented Programming",
+    "level": "intermediate",
+    "python_version": "3.11+",
+    "question": "How do private attributes (_name vs __name) work in Python?",
+    "variations": [
+      "single underscore vs double underscore in class",
+      "name mangling in python",
+      "private variables in python classes",
+      "encapsulation convention python"
+    ],
+    "answer": "A single leading underscore `_attr` signals 'internal use by convention'. A double leading underscore `__attr` triggers name mangling to `_ClassName__attr` to prevent accidental clashes in subclasses.",
+    "code": "class Box:\n    def __init__(self):\n        self._hint = 'internal'\n        self.__secret = 42\n\nb = Box()\nprint(b._hint, b._Box__secret)",
+    "raises_error": false,
+    "related": [
+      "oop_001",
+      "oop_006"
+    ],
+    "source_url": "https://docs.python.org/3/tutorial/classes.html#private-variables"
+  },
+  {
+    "id": "oop_010",
+    "topic": "Object-Oriented Programming",
+    "level": "advanced",
+    "python_version": "3.11+",
+    "question": "How do multiple inheritance and MRO (Method Resolution Order) work?",
+    "variations": [
+      "multiple inheritance in python",
+      "what is MRO in python",
+      "diamond problem super() python",
+      "ClassName.mro() order"
+    ],
+    "answer": "A class can inherit from multiple parents (`class C(A, B):`). Python uses C3 linearization to compute a consistent **MRO** (`C.mro()`), which determines the order `super()` searches for methods.",
+    "code": "class A:\n    def who(self): return 'A'\nclass B(A): pass\nclass C(A): pass\nclass D(B, C): pass\n\nprint([cls.__name__ for cls in D.mro()])",
+    "raises_error": false,
+    "related": [
+      "oop_003",
+      "oop_004"
+    ],
+    "source_url": "https://docs.python.org/3/howto/mro.html"
+  },
+  {
+    "id": "oop_011",
+    "topic": "Object-Oriented Programming",
+    "level": "advanced",
+    "python_version": "3.11+",
+    "question": "How do abstract base classes (ABC) and @abstractmethod work?",
+    "variations": [
+      "create abstract class in python",
+      "abc module ABC abstractmethod",
+      "define interface in python",
+      "prevent instantiating base class"
+    ],
+    "answer": "Inherit from `abc.ABC` and decorate required methods with `@abstractmethod`. Python prevents instantiating the base class directly until a subclass implements all abstract methods.",
+    "code": "from abc import ABC, abstractmethod\n\nclass Exporter(ABC):\n    @abstractmethod\n    def export(self): ...\n\nclass JsonExporter(Exporter):\n    def export(self): return '{}'\n\nprint(JsonExporter().export())",
+    "raises_error": false,
+    "related": [
+      "oop_003",
+      "oop_004"
+    ],
+    "source_url": "https://docs.python.org/3/library/abc.html"
+  },
+  {
+    "id": "oop_012",
+    "topic": "Object-Oriented Programming",
+    "level": "intermediate",
+    "python_version": "3.11+",
+    "question": "What is @dataclass in Python and when should I use it?",
+    "variations": [
+      "dataclasses module python",
+      "reduce boilerplate in data classes",
+      "dataclass vs regular class",
+      "field default_factory dataclass"
+    ],
+    "answer": "Decorating a class with `@dataclass` automatically generates `__init__`, `__repr__`, and `__eq__` from type-annotated fields, ideal for classes that primarily hold data.",
+    "code": "from dataclasses import dataclass\n\n@dataclass\nclass Card:\n    topic: str\n    level: str = 'beginner'\n\nc = Card('Lists')\nprint(c, c == Card('Lists'))",
+    "raises_error": false,
+    "related": [
+      "oop_001",
+      "oop_007",
+      "tuples_004"
+    ],
+    "source_url": "https://docs.python.org/3/library/dataclasses.html"
+  },
+  {
+    "id": "oop_013",
+    "topic": "Object-Oriented Programming",
+    "level": "intermediate",
+    "python_version": "3.11+",
+    "question": "What is the difference between composition and inheritance?",
+    "variations": [
+      "composition vs inheritance python",
+      "has-a vs is-a relationship oop",
+      "when to prefer composition over inheritance",
+      "object holding another object python"
+    ],
+    "answer": "Inheritance models an 'is-a' relationship (`Car` is a `Vehicle`), while composition models a 'has-a' relationship by storing another object as an attribute (`Car` has an `Engine`). Composition keeps classes loosely coupled.",
+    "code": "class Engine:\n    def start(self): return 'Engine ready'\nclass Car:\n    def __init__(self): self.engine = Engine()\n    def drive(self): return self.engine.start()\n\nprint(Car().drive())",
+    "raises_error": false,
+    "related": [
+      "oop_003",
+      "oop_001"
+    ],
+    "source_url": "https://docs.python.org/3/tutorial/classes.html"
+  },
+  {
+    "id": "oop_014",
+    "topic": "Object-Oriented Programming",
+    "level": "beginner",
+    "python_version": "3.11+",
+    "question": "How do isinstance() and issubclass() work with classes?",
+    "variations": [
+      "check if object is instance of class",
+      "check inheritance relationship issubclass",
+      "verify object type in oop",
+      "issubclass example python"
+    ],
+    "answer": "`isinstance(obj, Cls)` checks whether `obj` is an instance of `Cls` or any subclass of `Cls`. `issubclass(Sub, Base)` checks class-to-class inheritance directly.",
+    "code": "class Base: pass\nclass Sub(Base): pass\nobj = Sub()\nprint(isinstance(obj, Base), issubclass(Sub, Base))",
+    "raises_error": false,
+    "related": [
+      "datatypes_005",
+      "oop_003"
+    ],
+    "source_url": "https://docs.python.org/3/library/functions.html#issubclass"
+  },
+  {
+    "id": "oop_015",
+    "topic": "Object-Oriented Programming",
+    "level": "advanced",
+    "python_version": "3.11+",
+    "question": "How do I write a custom context manager for the with statement?",
+    "variations": [
+      "implement __enter__ and __exit__",
+      "contextlib contextmanager decorator",
+      "custom with statement python",
+      "automatic resource cleanup python"
+    ],
+    "answer": "Define `__enter__` and `__exit__` on a class, or use `@contextlib.contextmanager` with a `try...finally` generator, to guarantee setup and cleanup around a `with` block.",
+    "code": "from contextlib import contextmanager\n\n@contextmanager\ndef managed():\n    print('enter')\n    try:\n        yield 'resource'\n    finally:\n        print('exit')\n\nwith managed() as r:\n    print('using', r)",
+    "raises_error": false,
+    "related": [
+      "files_001",
+      "exceptions_001"
+    ],
+    "source_url": "https://docs.python.org/3/library/contextlib.html"
+  },
+  {
+    "id": "oop_016",
+    "topic": "Object-Oriented Programming",
+    "level": "intermediate",
+    "python_version": "3.11+",
+    "question": "How does enum.Enum work in Python?",
+    "variations": [
+      "create enumeration in python",
+      "enum class example",
+      "fixed set of named constants enum",
+      "access enum name and value"
+    ],
+    "answer": "Subclass `enum.Enum` to group a fixed set of symbolic constants. Each member has `.name` and `.value` attributes and avoids fragile magic strings or numbers.",
+    "code": "from enum import Enum\n\nclass Level(Enum):\n    BEGINNER = 1\n    INTERMEDIATE = 2\n\nprint(Level.BEGINNER.name, Level.BEGINNER.value)",
+    "raises_error": false,
+    "related": [
+      "variables_005",
+      "control_003"
+    ],
+    "source_url": "https://docs.python.org/3/library/enum.html"
+  },
+  {
+    "id": "exceptions_001",
+    "topic": "Exceptions",
+    "level": "beginner",
+    "python_version": "3.11+",
+    "question": "How do I handle errors with try, except, else, and finally in Python?",
+    "variations": [
+      "try except else finally python",
+      "catch an exception in python",
+      "prevent program crash on error",
+      "error handling python"
+    ],
+    "answer": "Put risky code inside `try`, handle specific errors in `except`, run success-only code in `else`, and put cleanup that must always execute inside `finally`.",
+    "code": "try:\n    result = 10 / 2\nexcept ZeroDivisionError:\n    print('Cannot divide by zero')\nelse:\n    print('Result:', result)\nfinally:\n    print('Cleanup done')",
+    "raises_error": false,
+    "related": [
+      "exceptions_002",
+      "exceptions_003",
+      "errors_009"
+    ],
+    "source_url": "https://docs.python.org/3/tutorial/errors.html#handling-exceptions"
+  },
+  {
+    "id": "exceptions_002",
+    "topic": "Exceptions",
+    "level": "beginner",
+    "python_version": "3.11+",
+    "question": "How do I catch multiple exception types in Python?",
+    "variations": [
+      "catch multiple exceptions in one except",
+      "multiple except blocks python",
+      "except ValueError TypeError",
+      "access exception message as e"
+    ],
+    "answer": "Use multiple `except` clauses for different handling, or group several exception types in a tuple `except (ValueError, TypeError) as err:` to handle them together.",
+    "code": "for raw in ['10', 'abc']:\n    try:\n        print(int(raw))\n    except (ValueError, TypeError) as err:\n        print('Invalid input:', err)",
+    "raises_error": false,
+    "related": [
+      "exceptions_001",
+      "errors_004"
+    ],
+    "source_url": "https://docs.python.org/3/tutorial/errors.html#handling-exceptions"
+  },
+  {
+    "id": "exceptions_003",
+    "topic": "Exceptions",
+    "level": "beginner",
+    "python_version": "3.11+",
+    "question": "How do I raise an exception manually in Python?",
+    "variations": [
+      "throw an error in python",
+      "raise ValueError example",
+      "re-raise caught exception",
+      "how does raise statement work"
+    ],
+    "answer": "Use `raise ExceptionType('helpful message')` to signal an error condition. Inside an `except` block, bare `raise` re-raises the active exception without losing its traceback.",
+    "code": "def set_age(age):\n    if age < 0:\n        raise ValueError('Age cannot be negative')\n    return age\n\ntry:\n    set_age(-1)\nexcept ValueError as e:\n    print('Caught:', e)",
+    "raises_error": false,
+    "related": [
+      "exceptions_001",
+      "exceptions_004"
+    ],
+    "source_url": "https://docs.python.org/3/tutorial/errors.html#raising-exceptions"
+  },
+  {
+    "id": "exceptions_004",
+    "topic": "Exceptions",
+    "level": "intermediate",
+    "python_version": "3.11+",
+    "question": "How do I create a custom exception class in Python?",
+    "variations": [
+      "user defined exception python",
+      "inherit from Exception class",
+      "custom error type python",
+      "raise custom exception"
+    ],
+    "answer": "Define a class that inherits from `Exception` (or a more specific built-in exception) so callers can catch your application errors distinctly.",
+    "code": "class InsufficientFundsError(Exception):\n    pass\n\ntry:\n    raise InsufficientFundsError('Balance is 0')\nexcept InsufficientFundsError as err:\n    print(err)",
+    "raises_error": false,
+    "related": [
+      "exceptions_003",
+      "oop_003"
+    ],
+    "source_url": "https://docs.python.org/3/tutorial/errors.html#user-defined-exceptions"
+  },
+  {
+    "id": "exceptions_005",
+    "topic": "Exceptions",
+    "level": "advanced",
+    "python_version": "3.11+",
+    "question": "What does raise NewError from original_error do?",
+    "variations": [
+      "exception chaining python",
+      "raise from None suppress context",
+      "preserve original traceback raise from",
+      "raise ... from e"
+    ],
+    "answer": "`raise NewError(...) from err` explicitly chains exceptions so the traceback records `err` as the direct cause. Using `from None` hides the earlier exception context when translating errors.",
+    "code": "try:\n    int('bad')\nexcept ValueError as err:\n    try:\n        raise RuntimeError('Config invalid') from err\n    except RuntimeError as chained:\n        print(chained, '| cause:', chained.__cause__)",
+    "raises_error": false,
+    "related": [
+      "exceptions_003",
+      "exceptions_004"
+    ],
+    "source_url": "https://docs.python.org/3/tutorial/errors.html#exception-chaining"
+  },
+  {
+    "id": "files_001",
+    "topic": "File Handling",
+    "level": "beginner",
+    "python_version": "3.11+",
+    "question": "How do I read and write files safely in Python?",
+    "variations": [
+      "open and read a file with python",
+      "why use with open",
+      "write text to a file python",
+      "file context manager"
+    ],
+    "answer": "Use `with open(path, mode, encoding='utf-8') as f:` so Python closes the file automatically even if an error occurs. Use `'r'` to read, `'w'` to overwrite, and `'a'` to append.",
+    "code": "import tempfile, os\npath = os.path.join(tempfile.gettempdir(), 'pypal_demo.txt')\nwith open(path, 'w', encoding='utf-8') as f:\n    f.write('Hello PyPal')\nwith open(path, 'r', encoding='utf-8') as f:\n    print(f.read())",
+    "raises_error": false,
+    "related": [
+      "files_002",
+      "files_003",
+      "oop_015"
+    ],
+    "source_url": "https://docs.python.org/3/tutorial/inputoutput.html#reading-and-writing-files"
+  },
+  {
+    "id": "files_002",
+    "topic": "File Handling",
+    "level": "beginner",
+    "python_version": "3.11+",
+    "question": "How do I read a text file line by line in Python?",
+    "variations": [
+      "iterate over lines in a file",
+      "readlines vs for line in file",
+      "read large file memory efficiently",
+      "strip newline when reading file"
+    ],
+    "answer": "Iterate directly over the file object (`for line in f:`) to read one line at a time without loading the whole file into memory, and call `line.rstrip('\\n')` to trim line endings.",
+    "code": "import io\nfake_file = io.StringIO('line 1\\nline 2\\n')\nfor idx, line in enumerate(fake_file, 1):\n    print(idx, line.rstrip())",
+    "raises_error": false,
+    "related": [
+      "files_001",
+      "strings_005"
+    ],
+    "source_url": "https://docs.python.org/3/tutorial/inputoutput.html#methods-of-file-objects"
+  },
+  {
+    "id": "files_003",
+    "topic": "File Handling",
+    "level": "intermediate",
+    "python_version": "3.11+",
+    "question": "How does pathlib.Path make file paths easier in Python?",
+    "variations": [
+      "pathlib Path vs os.path",
+      "check if file exists with pathlib",
+      "join paths with slash operator",
+      "read_text and write_text pathlib"
+    ],
+    "answer": "`pathlib.Path` provides an object-oriented, cross-platform way to build paths with `/`, check `.exists()`, list directories with `.glob()`, and quickly call `.read_text()` / `.write_text()`.",
+    "code": "from pathlib import Path\np = Path('docs') / 'notes.md'\nprint(p.name, p.suffix, p.parent)",
+    "raises_error": false,
+    "related": [
+      "files_001",
+      "errors_010"
+    ],
+    "source_url": "https://docs.python.org/3/library/pathlib.html"
+  },
+  {
+    "id": "files_004",
+    "topic": "File Handling",
+    "level": "beginner",
+    "python_version": "3.11+",
+    "question": "How do I read and write JSON data in Python?",
+    "variations": [
+      "parse json string or file python",
+      "json.loads vs json.load",
+      "convert dict to json string dumps",
+      "save dictionary as json file"
+    ],
+    "answer": "Use the `json` module: `json.load(f)` / `json.dump(obj, f)` work with open file objects, while `json.loads(s)` / `json.dumps(obj)` convert between JSON strings and Python dicts/lists.",
+    "code": "import json\ndata = {'app': 'PyPal', 'topics': 150}\ntext = json.dumps(data, indent=2)\nparsed = json.loads(text)\nprint(parsed['app'])",
+    "raises_error": false,
+    "related": [
+      "dicts_001",
+      "files_001"
+    ],
+    "source_url": "https://docs.python.org/3/library/json.html"
+  },
+  {
+    "id": "files_005",
+    "topic": "File Handling",
+    "level": "intermediate",
+    "python_version": "3.11+",
+    "question": "How do I read and write CSV files in Python?",
+    "variations": [
+      "csv.reader and csv.DictReader",
+      "parse csv file python",
+      "write rows to csv file",
+      "newline='' in csv open"
+    ],
+    "answer": "Use Python's built-in `csv` module (`csv.DictReader` reads each row as a dictionary keyed by column header). When opening real CSV files, always pass `newline=''`.",
+    "code": "import csv, io\nbuf = io.StringIO('name,score\\nAda,98\\nSam,91\\n')\nrows = list(csv.DictReader(buf))\nprint(rows[0]['name'], rows[0]['score'])",
+    "raises_error": false,
+    "related": [
+      "files_001",
+      "dicts_001"
+    ],
+    "source_url": "https://docs.python.org/3/library/csv.html"
+  },
+  {
+    "id": "modules_001",
+    "topic": "Modules and Packages",
+    "level": "beginner",
+    "python_version": "3.11+",
+    "question": "How do import statements work in Python?",
+    "variations": [
+      "import module vs from module import",
+      "import with alias as",
+      "why avoid from module import *",
+      "use standard library module python"
+    ],
+    "answer": "`import math` loads the whole module under its namespace (`math.sqrt`), while `from math import sqrt` binds specific names directly. Avoid `from mod import *` because it clutters the namespace.",
+    "code": "import math\nfrom math import pi as PI\nprint(math.sqrt(16), round(PI, 2))",
+    "raises_error": false,
+    "related": [
+      "modules_002",
+      "modules_003",
+      "errors_011"
+    ],
+    "source_url": "https://docs.python.org/3/tutorial/modules.html"
+  },
+  {
+    "id": "modules_002",
+    "topic": "Modules and Packages",
+    "level": "beginner",
+    "python_version": "3.11+",
+    "question": "What does if __name__ == '__main__': mean in Python?",
+    "variations": [
+      "why use if __name__ == '__main__'",
+      "what is __name__ variable",
+      "run code only when script executed directly",
+      "prevent code running on import"
+    ],
+    "answer": "When a file is run directly, Python sets `__name__` to `'__main__'`; when imported as a module, `__name__` is the module's name. Wrapping script code in `if __name__ == '__main__':` keeps imports clean.",
+    "code": "def greet():\n    return 'Helper ready'\n\nif __name__ == '__main__':\n    print(greet())",
+    "raises_error": false,
+    "related": [
+      "modules_001",
+      "modules_003"
+    ],
+    "source_url": "https://docs.python.org/3/library/__main__.html"
+  },
+  {
+    "id": "modules_003",
+    "topic": "Modules and Packages",
+    "level": "intermediate",
+    "python_version": "3.11+",
+    "question": "What is a Python package and what is __init__.py?",
+    "variations": [
+      "difference between module and package",
+      "purpose of __init__.py file",
+      "relative imports dot syntax",
+      "organize python project into folders"
+    ],
+    "answer": "A module is a single `.py` file, whereas a package is a directory of modules (traditionally containing an `__init__.py` file that marks it as a regular package and runs initialization or re-exports).",
+    "code": "import email.message\nmsg = email.message.EmailMessage()\nmsg['Subject'] = 'PyPal'\nprint(msg['Subject'])",
+    "raises_error": false,
+    "related": [
+      "modules_001",
+      "modules_002"
+    ],
+    "source_url": "https://docs.python.org/3/tutorial/modules.html#packages"
+  },
+  {
+    "id": "modules_004",
+    "topic": "Virtual Environments",
+    "level": "beginner",
+    "python_version": "3.11+",
+    "question": "What is a virtual environment (venv) and how do I create and activate one?",
+    "variations": [
+      "create venv in python",
+      "why use virtual environment",
+      "activate venv on windows powershell and linux",
+      "python -m venv command"
+    ],
+    "answer": "A virtual environment (`python -m venv .venv`) isolates a project's third-party packages from your system Python so projects never clash. Activate it via `.venv\\Scripts\\Activate.ps1` (PowerShell) or `source .venv/bin/activate` (Linux/macOS).",
+    "code": "import sys\nprint('Running Python executable:', sys.executable)",
+    "raises_error": false,
+    "related": [
+      "modules_005",
+      "errors_011"
+    ],
+    "source_url": "https://docs.python.org/3/tutorial/venv.html"
+  },
+  {
+    "id": "modules_005",
+    "topic": "Virtual Environments",
+    "level": "beginner",
+    "python_version": "3.11+",
+    "question": "How do pip and requirements.txt work?",
+    "variations": [
+      "install packages from requirements.txt",
+      "pip freeze > requirements.txt",
+      "manage python dependencies",
+      "how to use pip install"
+    ],
+    "answer": "`pip` installs third-party packages from PyPI into your active environment. Saving dependencies to `requirements.txt` lets anyone recreate the environment with `pip install -r requirements.txt`.",
+    "code": "import importlib.metadata as meta\nprint('Installed packages sample:', len(list(meta.distributions())))",
+    "raises_error": false,
+    "related": [
+      "modules_004",
+      "errors_011"
+    ],
+    "source_url": "https://docs.python.org/3/installing/index.html"
+  },
+  {
+    "id": "modules_006",
+    "topic": "Standard Library",
+    "level": "intermediate",
+    "python_version": "3.11+",
+    "question": "How do I work with dates and times using the datetime module?",
+    "variations": [
+      "get current date and time python",
+      "format date with strftime",
+      "parse date string strptime",
+      "add days with timedelta"
+    ],
+    "answer": "Use `datetime.now()` for the current date and time, `timedelta` for date arithmetic, `strftime()` to format into a string, and `strptime()` or `fromisoformat()` to parse strings.",
+    "code": "from datetime import date, timedelta\nd = date(2026, 12, 25)\nnext_week = d + timedelta(days=7)\nprint(d.strftime('%Y-%m-%d'), '->', next_week)",
+    "raises_error": false,
+    "related": [
+      "modules_001",
+      "strings_009"
+    ],
+    "source_url": "https://docs.python.org/3/library/datetime.html"
+  },
+  {
+    "id": "modules_007",
+    "topic": "Standard Library",
+    "level": "intermediate",
+    "python_version": "3.11+",
+    "question": "How do regular expressions work with the re module?",
+    "variations": [
+      "regex search and findall python",
+      "re.sub replace pattern",
+      "extract numbers from string with regex",
+      "python re module basics"
+    ],
+    "answer": "Python's `re` module matches text patterns: `re.search()` finds the first match, `re.findall()` returns all matches as a list, and `re.sub()` replaces matches. Always use raw strings `r'...'` for patterns.",
+    "code": "import re\ntext = 'Order #42 and #108'\nnums = re.findall(r'\\d+', text)\nprint(nums)",
+    "raises_error": false,
+    "related": [
+      "strings_003",
+      "strings_008"
+    ],
+    "source_url": "https://docs.python.org/3/library/re.html"
+  },
+  {
+    "id": "modules_008",
+    "topic": "Standard Library",
+    "level": "beginner",
+    "python_version": "3.11+",
+    "question": "How do I generate random numbers or pick random items in Python?",
+    "variations": [
+      "random integer randint python",
+      "pick random element from list choice",
+      "shuffle a list randomly",
+      "random module example"
+    ],
+    "answer": "Use the `random` module: `randint(a, b)` for an inclusive random integer, `choice(seq)` to pick one item, and `shuffle(lst)` to reorder a list in place.",
+    "code": "import random\nrandom.seed(42)\nprint(random.randint(1, 10), random.choice(['red', 'blue', 'gold']))",
+    "raises_error": false,
+    "related": [
+      "modules_001",
+      "lists_001"
+    ],
+    "source_url": "https://docs.python.org/3/library/random.html"
+  },
+  {
+    "id": "errors_001",
+    "topic": "Common Errors",
+    "level": "beginner",
+    "python_version": "3.11+",
+    "question": "What causes a KeyError in Python and how do I fix it?",
+    "variations": [
+      "how to fix KeyError",
+      "dictionary key not found error",
+      "avoid KeyError with get",
+      "why does dict raise KeyError"
+    ],
+    "answer": "A `KeyError` happens when you access a dictionary key with `d[key]` that does not exist. Fix it by checking `if key in d:` first or using `d.get(key, default)`.",
+    "code": "user = {'name': 'Lin'}\nprint(user['age'])  # intentionally raises KeyError",
+    "raises_error": true,
+    "expected_error": "KeyError",
+    "related": [
+      "dicts_001",
+      "dicts_003",
+      "exceptions_001"
+    ],
+    "source_url": "https://docs.python.org/3/library/exceptions.html#KeyError"
+  },
+  {
+    "id": "errors_002",
+    "topic": "Common Errors",
+    "level": "beginner",
+    "python_version": "3.11+",
+    "question": "What causes an IndexError (list index out of range) and how do I fix it?",
+    "variations": [
+      "list index out of range error",
+      "how to fix IndexError in python",
+      "off by one index error",
+      "why does lst[len(lst)] fail"
+    ],
+    "answer": "`IndexError` occurs when you index a sequence beyond its valid range (`0` to `len(seq) - 1`). Check `len(seq)` or iterate directly over items (`for item in seq:`) instead of indices.",
+    "code": "nums = [10, 20, 30]\nprint(nums[3])  # intentionally raises IndexError (valid indices are 0..2)",
+    "raises_error": true,
+    "expected_error": "IndexError",
+    "related": [
+      "lists_001",
+      "loops_005",
+      "exceptions_001"
+    ],
+    "source_url": "https://docs.python.org/3/library/exceptions.html#IndexError"
+  },
+  {
+    "id": "errors_003",
+    "topic": "Common Errors",
+    "level": "beginner",
+    "python_version": "3.11+",
+    "question": "What causes a TypeError in Python and how do I fix it?",
+    "variations": [
+      "cannot concatenate str and int TypeError",
+      "object is not subscriptable or not callable",
+      "how to fix TypeError python",
+      "unsupported operand types error"
+    ],
+    "answer": "`TypeError` happens when an operation receives an incompatible type—such as adding a `str` and an `int`, calling a non-function, or indexing an integer. Convert types explicitly (e.g. `str(n)`) or use f-strings.",
+    "code": "age = 20\nprint('Age: ' + age)  # intentionally raises TypeError",
+    "raises_error": true,
+    "expected_error": "TypeError",
+    "related": [
+      "datatypes_002",
+      "strings_001"
+    ],
+    "source_url": "https://docs.python.org/3/library/exceptions.html#TypeError"
+  },
+  {
+    "id": "errors_004",
+    "topic": "Common Errors",
+    "level": "beginner",
+    "python_version": "3.11+",
+    "question": "What causes a ValueError in Python and how do I fix it?",
+    "variations": [
+      "invalid literal for int() with base 10",
+      "how to fix ValueError python",
+      "not enough values to unpack ValueError",
+      "why does int('abc') fail"
+    ],
+    "answer": "`ValueError` means the argument has the right type (e.g. `str`) but an invalid value (e.g. `int('abc')`), or unpacking counts don't match. Validate input or catch `ValueError` with `try/except`.",
+    "code": "num = int('hello')  # intentionally raises ValueError",
+    "raises_error": true,
+    "expected_error": "ValueError",
+    "related": [
+      "datatypes_002",
+      "exceptions_002"
+    ],
+    "source_url": "https://docs.python.org/3/library/exceptions.html#ValueError"
+  },
+  {
+    "id": "errors_005",
+    "topic": "Common Errors",
+    "level": "beginner",
+    "python_version": "3.11+",
+    "question": "What causes a NameError in Python and how do I fix it?",
+    "variations": [
+      "name is not defined error",
+      "how to fix NameError python",
+      "forgot quotes around string NameError",
+      "typo in variable name error"
+    ],
+    "answer": "`NameError` occurs when you reference a variable or function that has not been defined in scope—often due to a typo, using a variable before assigning it, or forgetting quotes around a string.",
+    "code": "print(undefined_variable)  # intentionally raises NameError",
+    "raises_error": true,
+    "expected_error": "NameError",
+    "related": [
+      "variables_001",
+      "functions_007"
+    ],
+    "source_url": "https://docs.python.org/3/library/exceptions.html#NameError"
+  },
+  {
+    "id": "errors_006",
+    "topic": "Common Errors",
+    "level": "beginner",
+    "python_version": "3.11+",
+    "question": "What causes an AttributeError in Python and how do I fix it?",
+    "variations": [
+      "NoneType object has no attribute error",
+      "how to fix AttributeError python",
+      "list object has no attribute split",
+      "attribute does not exist on object"
+    ],
+    "answer": "`AttributeError` occurs when you access a method or attribute that the object's type does not have—frequently because a variable is unexpectedly `None` (for example after `lst = lst.sort()`).",
+    "code": "nums = [3, 1, 2].sort()  # sort() returns None!\nnums.append(4)  # intentionally raises AttributeError",
+    "raises_error": true,
+    "expected_error": "AttributeError",
+    "related": [
+      "lists_003",
+      "datatypes_003"
+    ],
+    "source_url": "https://docs.python.org/3/library/exceptions.html#AttributeError"
+  },
+  {
+    "id": "errors_007",
+    "topic": "Common Errors",
+    "level": "beginner",
+    "python_version": "3.11+",
+    "question": "What causes an IndentationError in Python and how do I fix it?",
+    "variations": [
+      "unexpected indent or expected an indented block",
+      "inconsistent use of tabs and spaces",
+      "how to fix IndentationError",
+      "python indentation rules"
+    ],
+    "answer": "Python uses indentation (4 spaces per level) to define code blocks. `IndentationError` happens when a block after `:` is missing indentation or mixes tabs and spaces. Configure your editor to insert 4 spaces.",
+    "code": "compile('def f():\\nprint(1)', '<demo>', 'exec')  # intentionally raises IndentationError",
+    "raises_error": true,
+    "expected_error": "IndentationError",
+    "related": [
+      "errors_008",
+      "control_001"
+    ],
+    "source_url": "https://docs.python.org/3/library/exceptions.html#IndentationError"
+  },
+  {
+    "id": "errors_008",
+    "topic": "Common Errors",
+    "level": "beginner",
+    "python_version": "3.11+",
+    "question": "What causes a SyntaxError in Python and how do I fix it?",
+    "variations": [
+      "invalid syntax error python",
+      "forgot colon or closing parenthesis",
+      "used = instead of == in if statement",
+      "how to debug SyntaxError"
+    ],
+    "answer": "`SyntaxError` means Python cannot parse the code before running it—commonly from a missing `:` after `if`/`def`/`for`, unclosed parentheses or quotes, or writing `=` instead of `==` in a condition.",
+    "code": "compile('if x = 5: pass', '<demo>', 'exec')  # intentionally raises SyntaxError",
+    "raises_error": true,
+    "expected_error": "SyntaxError",
+    "related": [
+      "errors_007",
+      "operators_003"
+    ],
+    "source_url": "https://docs.python.org/3/library/exceptions.html#SyntaxError"
+  },
+  {
+    "id": "errors_009",
+    "topic": "Common Errors",
+    "level": "beginner",
+    "python_version": "3.11+",
+    "question": "What causes a ZeroDivisionError and how do I avoid it?",
+    "variations": [
+      "division by zero python",
+      "how to handle ZeroDivisionError",
+      "check divisor before dividing",
+      "ZeroDivisionError modulo by zero"
+    ],
+    "answer": "`ZeroDivisionError` is raised whenever you divide or take modulo (`/` `//` `%`) by `0` or `0.0`. Guard against it with `if divisor != 0:` or catch it in a `try/except` block.",
+    "code": "x = 10 / 0  # intentionally raises ZeroDivisionError",
+    "raises_error": true,
+    "expected_error": "ZeroDivisionError",
+    "related": [
+      "operators_001",
+      "exceptions_001"
+    ],
+    "source_url": "https://docs.python.org/3/library/exceptions.html#ZeroDivisionError"
+  },
+  {
+    "id": "errors_010",
+    "topic": "Common Errors",
+    "level": "beginner",
+    "python_version": "3.11+",
+    "question": "What causes a FileNotFoundError and how do I fix it?",
+    "variations": [
+      "no such file or directory python",
+      "how to fix FileNotFoundError",
+      "wrong working directory when opening file",
+      "check if file exists before opening"
+    ],
+    "answer": "`FileNotFoundError` means Python cannot find the file at the given path—usually due to a relative path depending on the current working directory. Use `pathlib.Path(__file__).parent` or check `.exists()`.",
+    "code": "open('definitely_missing_pypal_file_12345.txt', 'r')  # intentionally raises FileNotFoundError",
+    "raises_error": true,
+    "expected_error": "FileNotFoundError",
+    "related": [
+      "files_001",
+      "files_003"
+    ],
+    "source_url": "https://docs.python.org/3/library/exceptions.html#FileNotFoundError"
+  },
+  {
+    "id": "errors_011",
+    "topic": "Common Errors",
+    "level": "beginner",
+    "python_version": "3.11+",
+    "question": "What causes ModuleNotFoundError / ImportError and how do I fix it?",
+    "variations": [
+      "no module named error python",
+      "how to fix ModuleNotFoundError",
+      "installed package in wrong python environment",
+      "circular import ImportError"
+    ],
+    "answer": "`ModuleNotFoundError` happens when the package is not installed in the active Python environment, the module name is misspelled, or your script isn't running from the project root.",
+    "code": "import non_existent_pypal_pkg_xyz  # intentionally raises ModuleNotFoundError",
+    "raises_error": true,
+    "expected_error": "ModuleNotFoundError",
+    "related": [
+      "modules_001",
+      "modules_004",
+      "modules_005"
+    ],
+    "source_url": "https://docs.python.org/3/library/exceptions.html#ModuleNotFoundError"
+  },
+  {
+    "id": "errors_012",
+    "topic": "Common Errors",
+    "level": "intermediate",
+    "python_version": "3.11+",
+    "question": "What causes UnboundLocalError and how do I fix it?",
+    "variations": [
+      "cannot access local variable where it is not associated with a value",
+      "local variable referenced before assignment",
+      "how to fix UnboundLocalError",
+      "assigning to global variable inside function error"
+    ],
+    "answer": "If you assign to a variable anywhere inside a function, Python treats it as local for the entire function. Reading it before that assignment raises `UnboundLocalError`. Pass it as a parameter or use `global`/`nonlocal` if intentional.",
+    "code": "count = 0\ndef bump():\n    count += 1  # intentionally raises UnboundLocalError\nbump()",
+    "raises_error": true,
+    "expected_error": "UnboundLocalError",
+    "related": [
+      "functions_007",
+      "functions_008"
+    ],
+    "source_url": "https://docs.python.org/3/library/exceptions.html#UnboundLocalError"
+  },
+  {
+    "id": "errors_013",
+    "topic": "Common Errors",
+    "level": "intermediate",
+    "python_version": "3.11+",
+    "question": "What causes RecursionError (maximum recursion depth exceeded)?",
+    "variations": [
+      "maximum recursion depth exceeded python",
+      "infinite recursion error",
+      "how to fix RecursionError",
+      "stack overflow in python recursion"
+    ],
+    "answer": "`RecursionError` occurs when a recursive function calls itself deeper than Python's recursion limit (usually 1000 frames)—typically because the base case is missing or never reached.",
+    "code": "def endless(n):\n    return endless(n + 1)\n\nendless(1)  # intentionally raises RecursionError",
+    "raises_error": true,
+    "expected_error": "RecursionError",
+    "related": [
+      "functions_011"
+    ],
+    "source_url": "https://docs.python.org/3/library/exceptions.html#RecursionError"
+  },
+  {
+    "id": "errors_014",
+    "topic": "Common Errors",
+    "level": "intermediate",
+    "python_version": "3.11+",
+    "question": "Why should I not remove items from a list while looping over it?",
+    "variations": [
+      "modify list while iterating bug",
+      "skipping elements when removing in for loop",
+      "safe way to filter list items",
+      "dictionary changed size during iteration"
+    ],
+    "answer": "Removing items from a list while iterating over it shifts indices left, causing elements to be skipped (and dicts raise `RuntimeError`). Build a new list with a list comprehension or iterate over a copy `items[:]`.",
+    "code": "nums = [1, 2, 3, 4, 5]\n# Safe: build filtered list instead of mutating during iteration\nodds = [n for n in nums if n % 2 != 0]\nprint(odds)",
+    "raises_error": false,
+    "related": [
+      "comprehensions_001",
+      "lists_005"
+    ],
+    "source_url": "https://docs.python.org/3/tutorial/controlflow.html#for-statements"
+  },
+  {
+    "id": "errors_015",
+    "topic": "Common Errors",
+    "level": "intermediate",
+    "python_version": "3.11+",
+    "question": "Why does 0.1 + 0.2 == 0.3 evaluate to False in Python?",
+    "variations": [
+      "floating point precision issue python",
+      "0.1 + 0.2 equals 0.30000000000000004",
+      "how to compare floats safely math.isclose",
+      "decimal module exact arithmetic"
+    ],
+    "answer": "Computers store floats in binary, where numbers like `0.1` and `0.2` have tiny rounding differences. Compare floats with `math.isclose()` or use `decimal.Decimal` for exact financial math.",
+    "code": "import math\nfrom decimal import Decimal\nprint(0.1 + 0.2 == 0.3, math.isclose(0.1 + 0.2, 0.3))\nprint(Decimal('0.1') + Decimal('0.2') == Decimal('0.3'))",
+    "raises_error": false,
+    "related": [
+      "datatypes_001",
+      "operators_003"
+    ],
+    "source_url": "https://docs.python.org/3/tutorial/floatingpoint.html"
+  },
+  {
+    "id": "errors_016",
+    "topic": "Common Errors",
+    "level": "intermediate",
+    "python_version": "3.11+",
+    "question": "What causes StopIteration and how do I handle next() safely?",
+    "variations": [
+      "StopIteration error with next()",
+      "default value in next() function",
+      "iterator exhausted python",
+      "handle StopIteration"
+    ],
+    "answer": "An iterator raises `StopIteration` when it has no more items. A `for` loop catches it automatically; when calling `next(it)` manually, pass a fallback default `next(it, None)` to avoid the error.",
+    "code": "it = iter([1])\nprint(next(it))\nnext(it)  # intentionally raises StopIteration",
+    "raises_error": true,
+    "expected_error": "StopIteration",
+    "related": [
+      "iterators_001",
+      "iterators_002"
+    ],
+    "source_url": "https://docs.python.org/3/library/exceptions.html#StopIteration"
+  }
+]

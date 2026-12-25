@@ -1,0 +1,1348 @@
+{
+  "kb_count": 159,
+  "validation_count": 60,
+  "test_count": 115,
+  "approaches": {
+    "tfidf": {
+      "tuned_thresholds": {
+        "answer_score": 0.42,
+        "clarify_score": 0.28,
+        "min_margin": 0.04,
+        "min_semantic_for_answer": 0.0,
+        "min_suggestion_score": 0.25
+      },
+      "validation_ranking": {
+        "count": 40,
+        "top1_acc": 0.55,
+        "top3_acc": 0.925,
+        "mean_ms": 3.13,
+        "p95_ms": 3.26,
+        "ranking_misses": [
+          {
+            "question": "how can I keep several ordered values that I can still edit later",
+            "category": "paraphrase",
+            "expected": "lists_001",
+            "got": [
+              "functions_006",
+              "lists_001",
+              "loops_003"
+            ],
+            "top_score": 0.1895,
+            "margin": 0.0561
+          },
+          {
+            "question": "grabbing a middle slice of elements from an array",
+            "category": "paraphrase",
+            "expected": "lists_002",
+            "got": [
+              "lists_008",
+              "lists_002",
+              "strings_002"
+            ],
+            "top_score": 0.2138,
+            "margin": 0.0179
+          },
+          {
+            "question": "putting numbers in a list from smallest to largest",
+            "category": "paraphrase",
+            "expected": "lists_003",
+            "got": [
+              "io_004",
+              "lists_001",
+              "lists_002"
+            ],
+            "top_score": 0.4071,
+            "margin": 0.2602
+          },
+          {
+            "question": "adding all items of one list onto the end of another",
+            "category": "paraphrase",
+            "expected": "lists_004",
+            "got": [
+              "loops_009",
+              "strings_005",
+              "lists_004"
+            ],
+            "top_score": 0.1783,
+            "margin": 0.0085
+          },
+          {
+            "question": "clone a nested list so editing the copy leaves original untouched",
+            "category": "paraphrase",
+            "expected": "lists_006",
+            "got": [
+              "comprehensions_004",
+              "lists_006",
+              "lists_007"
+            ],
+            "top_score": 0.2608,
+            "margin": 0.0136
+          },
+          {
+            "question": "making a sequence whose items cannot ever be changed",
+            "category": "paraphrase",
+            "expected": "tuples_001",
+            "got": [
+              "strings_006",
+              "tuples_001",
+              "errors_014"
+            ],
+            "top_score": 0.316,
+            "margin": 0.1812
+          },
+          {
+            "question": "making a tuple that holds just one value",
+            "category": "paraphrase",
+            "expected": "tuples_002",
+            "got": [
+              "tuples_001",
+              "tuples_002",
+              "tuples_003"
+            ],
+            "top_score": 0.2113,
+            "margin": 0.0069
+          },
+          {
+            "question": "mapping unique keys to their corresponding values",
+            "category": "paraphrase",
+            "expected": "dicts_001",
+            "got": [
+              "dicts_004",
+              "comprehensions_003",
+              "sets_001"
+            ],
+            "top_score": 0.1949,
+            "margin": 0.004
+          },
+          {
+            "question": "counting how many times each word appears in a list",
+            "category": "paraphrase",
+            "expected": "dicts_008",
+            "got": [
+              "strings_012",
+              "lists_009",
+              "dicts_008"
+            ],
+            "top_score": 0.4508,
+            "margin": 0.0229
+          },
+          {
+            "question": "converting text digits into an integer number",
+            "category": "paraphrase",
+            "expected": "datatypes_002",
+            "got": [
+              "iterators_003",
+              "io_002",
+              "strings_014"
+            ],
+            "top_score": 0.1761,
+            "margin": 0.016
+          },
+          {
+            "question": "how does == differ from the is keyword",
+            "category": "paraphrase",
+            "expected": "operators_005",
+            "got": [
+              "functions_001",
+              "functions_003",
+              "operators_005"
+            ],
+            "top_score": 0.2099,
+            "margin": 0.0116
+          },
+          {
+            "question": "getting the item position together with the item in a for loop",
+            "category": "paraphrase",
+            "expected": "loops_005",
+            "got": [
+              "loops_008",
+              "loops_001",
+              "loops_005"
+            ],
+            "top_score": 0.2659,
+            "margin": 0.0185
+          },
+          {
+            "question": "walking through two lists side by side in a loop",
+            "category": "paraphrase",
+            "expected": "loops_006",
+            "got": [
+              "loops_001",
+              "loops_006",
+              "dicts_004"
+            ],
+            "top_score": 0.2797,
+            "margin": 0.035
+          },
+          {
+            "question": "breaking a sentence into words and gluing them back with commas",
+            "category": "paraphrase",
+            "expected": "strings_004",
+            "got": [
+              "strings_009",
+              "strings_004",
+              "strings_007"
+            ],
+            "top_score": 0.2464,
+            "margin": 0.0632
+          },
+          {
+            "question": "accepting any number of positional or named parameters in def",
+            "category": "paraphrase",
+            "expected": "functions_002",
+            "got": [
+              "functions_005",
+              "functions_002",
+              "functions_003"
+            ],
+            "top_score": 0.3109,
+            "margin": 0.0832
+          },
+          {
+            "question": "opening a text file so it always closes afterwards",
+            "category": "paraphrase",
+            "expected": "files_001",
+            "got": [
+              "files_002",
+              "files_001",
+              "errors_010"
+            ],
+            "top_score": 0.2744,
+            "margin": 0.0726
+          },
+          {
+            "question": "what is decrator with @ syntx",
+            "category": "typo",
+            "expected": "decorators_001",
+            "got": [
+              "decorators_003",
+              "decorators_001",
+              "functions_015"
+            ],
+            "top_score": 0.4036,
+            "margin": 0.0194
+          },
+          {
+            "question": "datclass decorator in py",
+            "category": "typo",
+            "expected": "oop_012",
+            "got": [
+              "decorators_001",
+              "oop_012",
+              "decorators_003"
+            ],
+            "top_score": 0.3454,
+            "margin": 0.0415
+          }
+        ]
+      },
+      "validation_e2e": {
+        "answerable_count": 40,
+        "rejectable_count": 14,
+        "ambiguous_count": 6,
+        "exact_answer_rate": 0.3,
+        "clarify_on_answerable_rate": 0.3,
+        "wrong_answer_rate": 0.0,
+        "correct_rejection_rate": 0.8571,
+        "false_rejection_rate": 0.4,
+        "ambiguous_success_rate": 0.6667,
+        "mean_e2e_ms": 2.67,
+        "failures": [
+          {
+            "question": "how can I keep several ordered values that I can still edit later",
+            "category": "paraphrase",
+            "expected": "lists_001",
+            "actual": "not_found"
+          },
+          {
+            "question": "grabbing a middle slice of elements from an array",
+            "category": "paraphrase",
+            "expected": "lists_002",
+            "actual": "not_found"
+          },
+          {
+            "question": "putting numbers in a list from smallest to largest",
+            "category": "paraphrase",
+            "expected": "lists_003",
+            "actual": "clarify:['io_004']"
+          },
+          {
+            "question": "adding all items of one list onto the end of another",
+            "category": "paraphrase",
+            "expected": "lists_004",
+            "actual": "not_found"
+          },
+          {
+            "question": "clone a nested list so editing the copy leaves original untouched",
+            "category": "paraphrase",
+            "expected": "lists_006",
+            "actual": "not_found"
+          },
+          {
+            "question": "making a sequence whose items cannot ever be changed",
+            "category": "paraphrase",
+            "expected": "tuples_001",
+            "actual": "clarify:['strings_006']"
+          },
+          {
+            "question": "making a tuple that holds just one value",
+            "category": "paraphrase",
+            "expected": "tuples_002",
+            "actual": "not_found"
+          },
+          {
+            "question": "deduplicating items automatically in a collection",
+            "category": "paraphrase",
+            "expected": "sets_001",
+            "actual": "not_found"
+          },
+          {
+            "question": "mapping unique keys to their corresponding values",
+            "category": "paraphrase",
+            "expected": "dicts_001",
+            "actual": "not_found"
+          },
+          {
+            "question": "counting how many times each word appears in a list",
+            "category": "paraphrase",
+            "expected": "dicts_008",
+            "actual": "clarify:['strings_012', 'lists_009']"
+          },
+          {
+            "question": "converting text digits into an integer number",
+            "category": "paraphrase",
+            "expected": "datatypes_002",
+            "actual": "not_found"
+          },
+          {
+            "question": "how does == differ from the is keyword",
+            "category": "paraphrase",
+            "expected": "operators_005",
+            "actual": "not_found"
+          },
+          {
+            "question": "getting the item position together with the item in a for loop",
+            "category": "paraphrase",
+            "expected": "loops_005",
+            "actual": "not_found"
+          },
+          {
+            "question": "walking through two lists side by side in a loop",
+            "category": "paraphrase",
+            "expected": "loops_006",
+            "actual": "not_found"
+          },
+          {
+            "question": "breaking a sentence into words and gluing them back with commas",
+            "category": "paraphrase",
+            "expected": "strings_004",
+            "actual": "not_found"
+          },
+          {
+            "question": "trimming spaces and newlines from the edges of text",
+            "category": "paraphrase",
+            "expected": "strings_005",
+            "actual": "not_found"
+          },
+          {
+            "question": "why using [] as a default function argument causes weird bugs",
+            "category": "paraphrase",
+            "expected": "functions_004",
+            "actual": "not_found"
+          },
+          {
+            "question": "opening a text file so it always closes afterwards",
+            "category": "paraphrase",
+            "expected": "files_001",
+            "actual": "not_found"
+          },
+          {
+            "question": "how do tuples differ from lsts",
+            "category": "typo",
+            "expected": "tuples_001",
+            "actual": "not_found"
+          },
+          {
+            "question": "how to run parallel processes using multiprocessing.Pool",
+            "category": "uncovered",
+            "expected": "reject",
+            "actual": "clarify"
+          },
+          {
+            "question": "How many calories are in a banana?",
+            "category": "off_topic",
+            "expected": "reject",
+            "actual": "clarify"
+          },
+          {
+            "question": "how to reverse",
+            "category": "ambiguous",
+            "expected": "clarify:['lists_010', 'strings_002']",
+            "actual": "answer:lists_002"
+          },
+          {
+            "question": "how to format",
+            "category": "ambiguous",
+            "expected": "clarify:['modules_006', 'strings_001', 'strings_009']",
+            "actual": "not_found:['strings_009', 'modules_006']"
+          }
+        ]
+      },
+      "test_ranking": {
+        "count": 75,
+        "top1_acc": 0.8267,
+        "top3_acc": 0.9467,
+        "mean_ms": 6.79,
+        "p95_ms": 11.79,
+        "ranking_misses": [
+          {
+            "question": "assigning three variables together in a single statement",
+            "category": "paraphrase",
+            "expected": "variables_002",
+            "got": [
+              "decorators_003",
+              "variables_003",
+              "dicts_005"
+            ],
+            "top_score": 0.1518,
+            "margin": 0.0062
+          },
+          {
+            "question": "checking whether a value is inside a collection using in",
+            "category": "paraphrase",
+            "expected": "operators_006",
+            "got": [
+              "variables_001",
+              "loops_008",
+              "lists_001"
+            ],
+            "top_score": 0.1294,
+            "margin": 0.003
+          },
+          {
+            "question": "how to add 1 to a counter without ++ in Python",
+            "category": "paraphrase",
+            "expected": "operators_007",
+            "got": [
+              "lists_004",
+              "dicts_008",
+              "control_004"
+            ],
+            "top_score": 0.2919,
+            "margin": 0.0568
+          },
+          {
+            "question": "printing multiple items separated by dashes without a newline",
+            "category": "paraphrase",
+            "expected": "io_001",
+            "got": [
+              "lists_004",
+              "io_001",
+              "variables_002"
+            ],
+            "top_score": 0.2526,
+            "margin": 0.0341
+          },
+          {
+            "question": "writing a compact single-line conditional assignment",
+            "category": "paraphrase",
+            "expected": "control_002",
+            "got": [
+              "io_003",
+              "control_002",
+              "control_001"
+            ],
+            "top_score": 0.2856,
+            "margin": 0.0495
+          },
+          {
+            "question": "checking if x lies between 0 and 10 in one expression",
+            "category": "paraphrase",
+            "expected": "control_004",
+            "got": [
+              "control_002",
+              "control_004",
+              "generators_002"
+            ],
+            "top_score": 0.179,
+            "margin": 0.0029
+          },
+          {
+            "question": "taking characters from the end of a string backwards",
+            "category": "paraphrase",
+            "expected": "strings_002",
+            "got": [
+              "strings_005",
+              "strings_002",
+              "lists_010"
+            ],
+            "top_score": 0.2309,
+            "margin": 0.027
+          },
+          {
+            "question": "swapping one word for another inside text without mutating it",
+            "category": "paraphrase",
+            "expected": "strings_006",
+            "got": [
+              "dicts_008",
+              "strings_001",
+              "strings_008"
+            ],
+            "top_score": 0.1514,
+            "margin": 0.0012
+          },
+          {
+            "question": "requiring callers to pass certain arguments by keyword name",
+            "category": "paraphrase",
+            "expected": "functions_005",
+            "got": [
+              "functions_002",
+              "functions_003",
+              "functions_005"
+            ],
+            "top_score": 0.2479,
+            "margin": 0.0029
+          },
+          {
+            "question": "preserving a wrapped function's original name in a decorator",
+            "category": "paraphrase",
+            "expected": "decorators_002",
+            "got": [
+              "decorators_001",
+              "decorators_002",
+              "decorators_003"
+            ],
+            "top_score": 0.2583,
+            "margin": 0.0262
+          },
+          {
+            "question": "building paths across Windows and Linux using pathlib",
+            "category": "paraphrase",
+            "expected": "files_003",
+            "got": [
+              "modules_004",
+              "files_003",
+              "strings_003"
+            ],
+            "top_score": 0.2593,
+            "margin": 0.0233
+          },
+          {
+            "question": "reading and dumping JSON files in Python",
+            "category": "paraphrase",
+            "expected": "files_004",
+            "got": [
+              "files_005",
+              "files_004",
+              "files_001"
+            ],
+            "top_score": 0.2988,
+            "margin": 0.0342
+          },
+          {
+            "question": "how to handle ValuError int()",
+            "category": "typo",
+            "expected": "errors_004",
+            "got": [
+              "errors_009",
+              "errors_004",
+              "exceptions_002"
+            ],
+            "top_score": 0.3611,
+            "margin": 0.0429
+          }
+        ]
+      },
+      "test_e2e": {
+        "answerable_count": 75,
+        "rejectable_count": 30,
+        "ambiguous_count": 10,
+        "exact_answer_rate": 0.4667,
+        "clarify_on_answerable_rate": 0.3067,
+        "wrong_answer_rate": 0.0,
+        "correct_rejection_rate": 0.7667,
+        "false_rejection_rate": 0.2267,
+        "ambiguous_success_rate": 0.8,
+        "mean_e2e_ms": 4.94,
+        "failures": [
+          {
+            "question": "assigning three variables together in a single statement",
+            "category": "paraphrase",
+            "expected": "variables_002",
+            "actual": "not_found"
+          },
+          {
+            "question": "what naming style should Python variables follow",
+            "category": "paraphrase",
+            "expected": "variables_004",
+            "actual": "not_found"
+          },
+          {
+            "question": "how do modulo and exponentiation work in Python math",
+            "category": "paraphrase",
+            "expected": "operators_001",
+            "actual": "not_found"
+          },
+          {
+            "question": "checking whether a value is inside a collection using in",
+            "category": "paraphrase",
+            "expected": "operators_006",
+            "actual": "not_found"
+          },
+          {
+            "question": "how to add 1 to a counter without ++ in Python",
+            "category": "paraphrase",
+            "expected": "operators_007",
+            "actual": "clarify:['lists_004', 'dicts_008']"
+          },
+          {
+            "question": "assigning a variable right inside an if condition with :=",
+            "category": "paraphrase",
+            "expected": "operators_008",
+            "actual": "not_found"
+          },
+          {
+            "question": "printing multiple items separated by dashes without a newline",
+            "category": "paraphrase",
+            "expected": "io_001",
+            "actual": "not_found"
+          },
+          {
+            "question": "how do multi-branch conditions work with if and elif",
+            "category": "paraphrase",
+            "expected": "control_001",
+            "actual": "not_found"
+          },
+          {
+            "question": "checking if x lies between 0 and 10 in one expression",
+            "category": "paraphrase",
+            "expected": "control_004",
+            "actual": "not_found"
+          },
+          {
+            "question": "repeating code a fixed number of times with range",
+            "category": "paraphrase",
+            "expected": "loops_001",
+            "actual": "not_found"
+          },
+          {
+            "question": "looping until a condition turns false",
+            "category": "paraphrase",
+            "expected": "loops_002",
+            "actual": "not_found"
+          },
+          {
+            "question": "taking characters from the end of a string backwards",
+            "category": "paraphrase",
+            "expected": "strings_002",
+            "actual": "not_found"
+          },
+          {
+            "question": "swapping one word for another inside text without mutating it",
+            "category": "paraphrase",
+            "expected": "strings_006",
+            "actual": "not_found"
+          },
+          {
+            "question": "making independent rows in a two-dimensional Python grid",
+            "category": "paraphrase",
+            "expected": "lists_007",
+            "actual": "not_found"
+          },
+          {
+            "question": "capturing the first element and the rest of a list with *",
+            "category": "paraphrase",
+            "expected": "lists_008",
+            "actual": "not_found"
+          },
+          {
+            "question": "requiring callers to pass certain arguments by keyword name",
+            "category": "paraphrase",
+            "expected": "functions_005",
+            "actual": "not_found"
+          },
+          {
+            "question": "preserving a wrapped function's original name in a decorator",
+            "category": "paraphrase",
+            "expected": "decorators_002",
+            "actual": "not_found"
+          },
+          {
+            "question": "building paths across Windows and Linux using pathlib",
+            "category": "paraphrase",
+            "expected": "files_003",
+            "actual": "not_found"
+          },
+          {
+            "question": "how do I create a thread pool with concurrent.futures",
+            "category": "uncovered",
+            "expected": "reject",
+            "actual": "clarify"
+          },
+          {
+            "question": "how to build a Flask REST API route in Python",
+            "category": "uncovered",
+            "expected": "reject",
+            "actual": "clarify"
+          },
+          {
+            "question": "how to use pandas DataFrame groupby aggregation",
+            "category": "uncovered",
+            "expected": "reject",
+            "actual": "clarify"
+          },
+          {
+            "question": "how do Python descriptors __get__ and __set__ work",
+            "category": "uncovered",
+            "expected": "reject",
+            "actual": "clarify"
+          },
+          {
+            "question": "what is the Global Interpreter Lock (GIL) in CPython",
+            "category": "uncovered",
+            "expected": "reject",
+            "actual": "clarify"
+          },
+          {
+            "question": "how to write fixtures and parametrize tests in pytest",
+            "category": "uncovered",
+            "expected": "reject",
+            "actual": "clarify"
+          },
+          {
+            "question": "What is a good workout routine for beginners?",
+            "category": "off_topic",
+            "expected": "reject",
+            "actual": "clarify"
+          },
+          {
+            "question": "difference between",
+            "category": "ambiguous",
+            "expected": "clarify:['operators_002', 'operators_005', 'tuples_001']",
+            "actual": "clarify:['loops_002', 'sets_003', 'loops_007']"
+          },
+          {
+            "question": "looping",
+            "category": "ambiguous",
+            "expected": "clarify:['loops_001', 'loops_002', 'loops_005']",
+            "actual": "not_found:[]"
+          }
+        ]
+      }
+    },
+    "semantic": {
+      "tuned_thresholds": {
+        "answer_score": 0.54,
+        "clarify_score": 0.46,
+        "min_margin": 0.02,
+        "min_semantic_for_answer": 0.0,
+        "min_suggestion_score": 0.25
+      },
+      "validation_ranking": {
+        "count": 40,
+        "top1_acc": 0.825,
+        "top3_acc": 1.0,
+        "mean_ms": 11.34,
+        "p95_ms": 18.21,
+        "ranking_misses": [
+          {
+            "question": "putting numbers in a list from smallest to largest",
+            "category": "paraphrase",
+            "expected": "lists_003",
+            "got": [
+              "io_004",
+              "lists_003",
+              "lists_010"
+            ],
+            "top_score": 0.6267,
+            "margin": 0.0956
+          },
+          {
+            "question": "making a sequence whose items cannot ever be changed",
+            "category": "paraphrase",
+            "expected": "tuples_001",
+            "got": [
+              "loops_010",
+              "tuples_001",
+              "lists_001"
+            ],
+            "top_score": 0.4577,
+            "margin": 0.0254
+          },
+          {
+            "question": "converting text digits into an integer number",
+            "category": "paraphrase",
+            "expected": "datatypes_002",
+            "got": [
+              "io_002",
+              "datatypes_002",
+              "strings_014"
+            ],
+            "top_score": 0.585,
+            "margin": 0.0767
+          },
+          {
+            "question": "getting the item position together with the item in a for loop",
+            "category": "paraphrase",
+            "expected": "loops_005",
+            "got": [
+              "loops_001",
+              "loops_005",
+              "lists_009"
+            ],
+            "top_score": 0.6331,
+            "margin": 0.0613
+          },
+          {
+            "question": "list comprehenson exmaple",
+            "category": "typo",
+            "expected": "comprehensions_001",
+            "got": [
+              "strings_004",
+              "tuples_002",
+              "comprehensions_001"
+            ],
+            "top_score": 0.4839,
+            "margin": 0.0119
+          },
+          {
+            "question": "try excpt error handlng",
+            "category": "typo",
+            "expected": "exceptions_001",
+            "got": [
+              "errors_010",
+              "exceptions_002",
+              "exceptions_001"
+            ],
+            "top_score": 0.3216,
+            "margin": 0.022
+          },
+          {
+            "question": "datclass decorator in py",
+            "category": "typo",
+            "expected": "oop_012",
+            "got": [
+              "decorators_003",
+              "decorators_001",
+              "oop_012"
+            ],
+            "top_score": 0.6978,
+            "margin": 0.0349
+          }
+        ]
+      },
+      "validation_e2e": {
+        "answerable_count": 40,
+        "rejectable_count": 14,
+        "ambiguous_count": 6,
+        "exact_answer_rate": 0.6,
+        "clarify_on_answerable_rate": 0.15,
+        "wrong_answer_rate": 0.0926,
+        "correct_rejection_rate": 0.9286,
+        "false_rejection_rate": 0.15,
+        "ambiguous_success_rate": 1.0,
+        "mean_e2e_ms": 10.08,
+        "failures": [
+          {
+            "question": "grabbing a middle slice of elements from an array",
+            "category": "paraphrase",
+            "expected": "lists_002",
+            "actual": "not_found"
+          },
+          {
+            "question": "putting numbers in a list from smallest to largest",
+            "category": "paraphrase",
+            "expected": "lists_003",
+            "actual": "answer:io_004"
+          },
+          {
+            "question": "making a sequence whose items cannot ever be changed",
+            "category": "paraphrase",
+            "expected": "tuples_001",
+            "actual": "not_found"
+          },
+          {
+            "question": "converting text digits into an integer number",
+            "category": "paraphrase",
+            "expected": "datatypes_002",
+            "actual": "answer:io_002"
+          },
+          {
+            "question": "getting the item position together with the item in a for loop",
+            "category": "paraphrase",
+            "expected": "loops_005",
+            "actual": "answer:loops_001"
+          },
+          {
+            "question": "wat is dictonary",
+            "category": "typo",
+            "expected": "dicts_001",
+            "actual": "not_found"
+          },
+          {
+            "question": "how to wrtite a funtion in pyhton",
+            "category": "typo",
+            "expected": "functions_001",
+            "actual": "not_found"
+          },
+          {
+            "question": "try excpt error handlng",
+            "category": "typo",
+            "expected": "exceptions_001",
+            "actual": "not_found"
+          },
+          {
+            "question": "what is decrator with @ syntx",
+            "category": "typo",
+            "expected": "decorators_001",
+            "actual": "not_found"
+          },
+          {
+            "question": "datclass decorator in py",
+            "category": "typo",
+            "expected": "oop_012",
+            "actual": "answer:decorators_003"
+          },
+          {
+            "question": "what does __slots__ do on a Python class",
+            "category": "uncovered",
+            "expected": "reject",
+            "actual": "answer:oop_001"
+          }
+        ]
+      },
+      "test_ranking": {
+        "count": 75,
+        "top1_acc": 0.88,
+        "top3_acc": 0.9867,
+        "mean_ms": 10.53,
+        "p95_ms": 11.12,
+        "ranking_misses": [
+          {
+            "question": "computing the total and largest number in a collection",
+            "category": "paraphrase",
+            "expected": "io_004",
+            "got": [
+              "dicts_008",
+              "io_004",
+              "lists_009"
+            ],
+            "top_score": 0.5066,
+            "margin": 0.0094
+          },
+          {
+            "question": "repeating code a fixed number of times with range",
+            "category": "paraphrase",
+            "expected": "loops_001",
+            "got": [
+              "loops_010",
+              "loops_001",
+              "loops_002"
+            ],
+            "top_score": 0.5381,
+            "margin": 0.0019
+          },
+          {
+            "question": "making independent rows in a two-dimensional Python grid",
+            "category": "paraphrase",
+            "expected": "lists_007",
+            "got": [
+              "loops_008",
+              "lists_007",
+              "comprehensions_004"
+            ],
+            "top_score": 0.568,
+            "margin": 0.0024
+          },
+          {
+            "question": "requiring callers to pass certain arguments by keyword name",
+            "category": "paraphrase",
+            "expected": "functions_005",
+            "got": [
+              "functions_002",
+              "functions_005",
+              "functions_003"
+            ],
+            "top_score": 0.6318,
+            "margin": 0.0243
+          },
+          {
+            "question": "whle loop synatx pyhton",
+            "category": "typo",
+            "expected": "loops_002",
+            "got": [
+              "iterators_001",
+              "loops_003",
+              "loops_004"
+            ],
+            "top_score": 0.4089,
+            "margin": 0.0293
+          },
+          {
+            "question": "define a clas and __init__ methd",
+            "category": "typo",
+            "expected": "oop_001",
+            "got": [
+              "oop_005",
+              "oop_001",
+              "oop_016"
+            ],
+            "top_score": 0.29,
+            "margin": 0.0225
+          },
+          {
+            "question": "generatr experssion vs list comp",
+            "category": "typo",
+            "expected": "generators_002",
+            "got": [
+              "generators_001",
+              "lists_001",
+              "generators_002"
+            ],
+            "top_score": 0.4976,
+            "margin": 0.0695
+          },
+          {
+            "question": "what causes TypeEror str and int",
+            "category": "typo",
+            "expected": "errors_003",
+            "got": [
+              "datatypes_002",
+              "errors_003",
+              "strings_014"
+            ],
+            "top_score": 0.5275,
+            "margin": 0.0629
+          },
+          {
+            "question": "how to handle ValuError int()",
+            "category": "typo",
+            "expected": "errors_004",
+            "got": [
+              "datatypes_002",
+              "errors_004",
+              "datatypes_005"
+            ],
+            "top_score": 0.53,
+            "margin": 0.0339
+          }
+        ]
+      },
+      "test_e2e": {
+        "answerable_count": 75,
+        "rejectable_count": 30,
+        "ambiguous_count": 10,
+        "exact_answer_rate": 0.7867,
+        "clarify_on_answerable_rate": 0.16,
+        "wrong_answer_rate": 0.0286,
+        "correct_rejection_rate": 0.8333,
+        "false_rejection_rate": 0.04,
+        "ambiguous_success_rate": 0.6,
+        "mean_e2e_ms": 9.6,
+        "failures": [
+          {
+            "question": "requiring callers to pass certain arguments by keyword name",
+            "category": "paraphrase",
+            "expected": "functions_005",
+            "actual": "answer:functions_002"
+          },
+          {
+            "question": "whle loop synatx pyhton",
+            "category": "typo",
+            "expected": "loops_002",
+            "actual": "not_found"
+          },
+          {
+            "question": "define a clas and __init__ methd",
+            "category": "typo",
+            "expected": "oop_001",
+            "actual": "not_found"
+          },
+          {
+            "question": "UnboundLoclError inside funtion",
+            "category": "typo",
+            "expected": "errors_012",
+            "actual": "not_found"
+          },
+          {
+            "question": "how do Python metaclasses customize class creation",
+            "category": "uncovered",
+            "expected": "reject",
+            "actual": "answer:oop_001"
+          },
+          {
+            "question": "how does Python garbage collection handle reference cycles",
+            "category": "uncovered",
+            "expected": "reject",
+            "actual": "clarify"
+          },
+          {
+            "question": "how do Python descriptors __get__ and __set__ work",
+            "category": "uncovered",
+            "expected": "reject",
+            "actual": "answer:sets_001"
+          },
+          {
+            "question": "how to inspect bytecode with the dis module in Python",
+            "category": "uncovered",
+            "expected": "reject",
+            "actual": "clarify"
+          },
+          {
+            "question": "how to call C libraries from Python with ctypes",
+            "category": "uncovered",
+            "expected": "reject",
+            "actual": "clarify"
+          },
+          {
+            "question": "difference between",
+            "category": "ambiguous",
+            "expected": "clarify:['operators_002', 'operators_005', 'tuples_001']",
+            "actual": "not_found:['operators_005', 'sets_003', 'loops_002']"
+          },
+          {
+            "question": "how to check if exists",
+            "category": "ambiguous",
+            "expected": "clarify:['dicts_003', 'files_003', 'operators_006']",
+            "actual": "answer:lists_009"
+          },
+          {
+            "question": "how to merge",
+            "category": "ambiguous",
+            "expected": "clarify:['dicts_005', 'iterators_003', 'lists_004']",
+            "actual": "not_found:['dicts_005', 'loops_006', 'strings_004']"
+          },
+          {
+            "question": "looping",
+            "category": "ambiguous",
+            "expected": "clarify:['loops_001', 'loops_002', 'loops_005']",
+            "actual": "answer:loops_008"
+          }
+        ]
+      }
+    },
+    "hybrid": {
+      "tuned_thresholds": {
+        "answer_score": 0.42,
+        "clarify_score": 0.34,
+        "min_margin": 0.06,
+        "min_semantic_for_answer": 0.46,
+        "min_suggestion_score": 0.25
+      },
+      "validation_ranking": {
+        "count": 40,
+        "top1_acc": 0.825,
+        "top3_acc": 1.0,
+        "mean_ms": 9.74,
+        "p95_ms": 10.65,
+        "ranking_misses": [
+          {
+            "question": "putting numbers in a list from smallest to largest",
+            "category": "paraphrase",
+            "expected": "lists_003",
+            "got": [
+              "io_004",
+              "lists_003",
+              "lists_001"
+            ],
+            "top_score": 0.5498,
+            "margin": 0.1672
+          },
+          {
+            "question": "making a sequence whose items cannot ever be changed",
+            "category": "paraphrase",
+            "expected": "tuples_001",
+            "got": [
+              "loops_010",
+              "tuples_001",
+              "errors_014"
+            ],
+            "top_score": 0.3332,
+            "margin": 0.0051
+          },
+          {
+            "question": "mapping unique keys to their corresponding values",
+            "category": "paraphrase",
+            "expected": "dicts_001",
+            "got": [
+              "comprehensions_003",
+              "dicts_001",
+              "comprehensions_002"
+            ],
+            "top_score": 0.3624,
+            "margin": 0.0315
+          },
+          {
+            "question": "counting how many times each word appears in a list",
+            "category": "paraphrase",
+            "expected": "dicts_008",
+            "got": [
+              "strings_012",
+              "lists_009",
+              "dicts_008"
+            ],
+            "top_score": 0.5919,
+            "margin": 0.0367
+          },
+          {
+            "question": "converting text digits into an integer number",
+            "category": "paraphrase",
+            "expected": "datatypes_002",
+            "got": [
+              "io_002",
+              "strings_014",
+              "datatypes_002"
+            ],
+            "top_score": 0.4363,
+            "margin": 0.0565
+          },
+          {
+            "question": "getting the item position together with the item in a for loop",
+            "category": "paraphrase",
+            "expected": "loops_005",
+            "got": [
+              "loops_001",
+              "loops_008",
+              "loops_005"
+            ],
+            "top_score": 0.4981,
+            "margin": 0.0612
+          },
+          {
+            "question": "datclass decorator in py",
+            "category": "typo",
+            "expected": "oop_012",
+            "got": [
+              "decorators_001",
+              "decorators_003",
+              "oop_012"
+            ],
+            "top_score": 0.5518,
+            "margin": 0.0194
+          }
+        ]
+      },
+      "validation_e2e": {
+        "answerable_count": 40,
+        "rejectable_count": 14,
+        "ambiguous_count": 6,
+        "exact_answer_rate": 0.6,
+        "clarify_on_answerable_rate": 0.3,
+        "wrong_answer_rate": 0.037,
+        "correct_rejection_rate": 0.8571,
+        "false_rejection_rate": 0.05,
+        "ambiguous_success_rate": 1.0,
+        "mean_e2e_ms": 9.49,
+        "failures": [
+          {
+            "question": "putting numbers in a list from smallest to largest",
+            "category": "paraphrase",
+            "expected": "lists_003",
+            "actual": "answer:io_004"
+          },
+          {
+            "question": "making a sequence whose items cannot ever be changed",
+            "category": "paraphrase",
+            "expected": "tuples_001",
+            "actual": "not_found"
+          },
+          {
+            "question": "getting the item position together with the item in a for loop",
+            "category": "paraphrase",
+            "expected": "loops_005",
+            "actual": "answer:loops_001"
+          },
+          {
+            "question": "what is decrator with @ syntx",
+            "category": "typo",
+            "expected": "decorators_001",
+            "actual": "not_found"
+          },
+          {
+            "question": "how to run parallel processes using multiprocessing.Pool",
+            "category": "uncovered",
+            "expected": "reject",
+            "actual": "clarify"
+          },
+          {
+            "question": "what does __slots__ do on a Python class",
+            "category": "uncovered",
+            "expected": "reject",
+            "actual": "clarify"
+          }
+        ]
+      },
+      "test_ranking": {
+        "count": 75,
+        "top1_acc": 0.9867,
+        "top3_acc": 1.0,
+        "mean_ms": 10.22,
+        "p95_ms": 10.74,
+        "ranking_misses": [
+          {
+            "question": "requiring callers to pass certain arguments by keyword name",
+            "category": "paraphrase",
+            "expected": "functions_005",
+            "got": [
+              "functions_002",
+              "functions_005",
+              "functions_003"
+            ],
+            "top_score": 0.4975,
+            "margin": 0.0175
+          }
+        ]
+      },
+      "test_e2e": {
+        "answerable_count": 75,
+        "rejectable_count": 30,
+        "ambiguous_count": 10,
+        "exact_answer_rate": 0.8267,
+        "clarify_on_answerable_rate": 0.16,
+        "wrong_answer_rate": 0.0095,
+        "correct_rejection_rate": 0.8333,
+        "false_rejection_rate": 0.0133,
+        "ambiguous_success_rate": 1.0,
+        "mean_e2e_ms": 17.18,
+        "failures": [
+          {
+            "question": "define a clas and __init__ methd",
+            "category": "typo",
+            "expected": "oop_001",
+            "actual": "not_found"
+          },
+          {
+            "question": "how do Python metaclasses customize class creation",
+            "category": "uncovered",
+            "expected": "reject",
+            "actual": "clarify"
+          },
+          {
+            "question": "how do Python descriptors __get__ and __set__ work",
+            "category": "uncovered",
+            "expected": "reject",
+            "actual": "answer:sets_001"
+          },
+          {
+            "question": "what is the Global Interpreter Lock (GIL) in CPython",
+            "category": "uncovered",
+            "expected": "reject",
+            "actual": "clarify"
+          },
+          {
+            "question": "how to call C libraries from Python with ctypes",
+            "category": "uncovered",
+            "expected": "reject",
+            "actual": "clarify"
+          },
+          {
+            "question": "how does numpy array broadcasting work",
+            "category": "uncovered",
+            "expected": "reject",
+            "actual": "clarify"
+          }
+        ]
+      }
+    }
+  }
+}

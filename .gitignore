@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+
+# Precomputed indexes / local logs
+backend/data/index/
+backend/data/logs/
+*.npz
+*.npy
+*.joblib
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+frontend/tsconfig.tsbuildinfo
+*.local
+
+# Agent scratch / IDE & OS
+.gemini/
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
