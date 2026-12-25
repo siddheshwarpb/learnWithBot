@@ -19,6 +19,21 @@
 
 ## Architecture & Repository Layout
 
+See [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) for the full system specification, decision pipeline, SSE streaming sequence, and module inventory.
+
+```mermaid
+flowchart LR
+    UI["React + Vite + TS UI"] -->|REST / SSE| API["FastAPI (/api/chat, /api/chat/stream)"]
+    API --> Guard["Pre-Match Language & Off-Topic Guard"]
+    Guard --> Ctx["Multi-Turn QueryContextualizer + Traceback Analyzer"]
+    Ctx --> Sparse["TextPreprocessor + TF-IDF (0.35)"]
+    Ctx --> Dense["Raw Prompt + all-MiniLM-L6-v2 (0.65)"]
+    Sparse --> Gate["Confidence & Margin Gate"]
+    Dense --> Gate
+    Gate -->|kb_exact / debug_traceback / clarify / not_found| KB["159-Entry Verified Python KB"]
+    Gate -->|optional synthesized fallback| Ollama["Local Ollama (CPU/iGPU)"]
+```
+
 ```text
 backend/
   app/
